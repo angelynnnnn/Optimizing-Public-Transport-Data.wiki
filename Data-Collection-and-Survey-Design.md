@@ -1,1 +1,3 @@
-### Target Audience 
+Data collection for this project targets NUS students, faculty, staff, and campus visitors to gain insights into their travel patterns, preferences, and pain points related to the shuttle bus service. Survey questions are carefully crafted to capture data on travel frequency, peak travel times, preferred routes, satisfaction levels, and common frustrations, such as overcrowding and service reliability.
+
+To ensure sufficient data volume for analysis, a synthetic data generation plan is in place to supplement real survey data if needed. This plan outlines assumptions and patterns derived from public datasets to create realistic synthetic responses that align with real-world transport trends. All data sources, including public transport datasets and custom survey data, will be documented with details of any assumptions and generation methods used for synthetic data. (Need to edit this to show more detailed plan of the synthetic data analysis)
