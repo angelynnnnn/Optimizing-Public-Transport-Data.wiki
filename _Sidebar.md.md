@@ -3,7 +3,7 @@
 - [3. Challenges](Challenges)
 - [4. Data Understanding](Data-Understanding)
 - [5. Data Preparation](Data-Preparation)
-- [6A. Modeling Group A](Modeling-Group-A)
+- [6 & 7 Q1a. Modeling & Evaluation A](Modeling-Group-A)
 - [6B. Modeling Group B](Modeling-Group-B)
 - [7A. Evaluation Group A](Evaluation-Group-A)
 - [7B. Evaluation Group B](Evaluation-Group-B)
