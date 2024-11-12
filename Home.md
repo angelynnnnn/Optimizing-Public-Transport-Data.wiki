@@ -1,4 +1,4 @@
-Home# Project Overview and Objectives
+# Project Overview and Objectives
 
 The often erratic waiting times for internal shuttle buses at the National University of Singapore (NUS) campus create significant challenges for students, with wait times reaching up to 30 minutes. These issues stem from factors such as bus capacity limitations and route inefficiencies, leading to overcrowded buses and delays. This project aims to develop data-driven solutions to allocate resources more efficiently, reducing wait times and addressing key issues like overcrowding, route coverage, and service reliability. By optimizing the shuttle bus service, we hope to enhance overall user satisfaction and operational efficiency.
 
