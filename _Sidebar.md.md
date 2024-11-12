@@ -3,7 +3,7 @@
 - [3. Challenges](Challenges)
 - [4. Data Understanding](Data-Understanding)
 - [5. Data Preparation](Data-Preparation)
-- [6 & 7 Optional Question 1. Modeling & Evaluation A](Modeling-Group-A)
+- [6 & 7 Optional Question 1. Modeling & Evaluation A](6 & 7 Optional Question 1. Modeling & Evaluation A)
 - [6 & 7 . Question 1a Modeling & Evaluation A](Modeling-Group-B)
 - [6 & 7 . Question 1b Modeling & Evaluation A](Evaluation-Group-A)
 - [6 & 7 . Question 1c Modeling & Evaluation A](Evaluation-Group-B)
