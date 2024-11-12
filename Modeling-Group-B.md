@@ -1,7 +1,7 @@
 # Group A (User Behavior and Satisfaction)
 
 
-## Optional Question 1 
+## Question 1 
 
 ### Modeling Techniques Considered
 
