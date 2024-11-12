@@ -1,6 +1,5 @@
 # Group A (User Behavior and Satisfaction)
 
-
 ## Optional Question 1 
 
 ### Modeling Techniques Considered
@@ -29,10 +28,6 @@ LDA Coherence Score: Coherence scores were used to evaluate the quality of the t
 
 K-means Silhouette Score: For the K-means clustering model, silhouette scores were used to measure how well-separated the clusters were, with higher scores indicating more distinct and well-defined clusters. The silhouette analysis revealed that 10 clusters achieved the highest score, capturing clearly differentiated response groups. This clustering provided an effective segmentation of user feedback, allowing for a targeted analysis of user sentiment patterns and highlighting specific areas of satisfaction and concern.
 
-# Group A (User Behavior and Satisfaction)
-
-
-## Optional Question 1 
 
 ### Evaluation of model performance against business objectives
 
@@ -61,7 +56,6 @@ Explore Advanced NLP Models: Experimenting with transformer-based models, such a
 Update Model Parameters Regularly: As more data becomes available, regularly tuning the model parameters (e.g., number of topics in LDA, number of clusters in K-means) would allow for continuous improvement in model accuracy and relevance.
 
 Refine Synthetic Data Generation: Improving the process for generating synthetic data, perhaps by using generative language models, would help ensure synthetic data better reflects the diversity and depth of actual user feedback.
-
 
 
 
