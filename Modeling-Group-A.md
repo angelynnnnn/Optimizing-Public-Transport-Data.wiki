@@ -37,26 +37,19 @@ K-means Clustering Performance: The clustering model further segmented responses
 
 ### Limitations of the Current Approach
 
-Limited Sample Size: The small number of initial survey responses limits the robustness of the models. This constraint can affect the reliability of the identified topics and clusters, as a larger dataset would likely capture a broader range of user feedback patterns.
+Small Sample Size: The limited number of initial responses restricts the robustness of the LDA and K-means models. With a small dataset of around 80 responses, many of which does not provide useful information, the models may not capture the full range of user sentiments and feedback patterns, which could lead to topics and clusters that are less representative of the overall user population.
 
-Synthetic Data: While synthetic data was generated to expand the dataset, it may lack the nuance of actual user responses. This limitation can affect the depth and specificity of the themes and clusters, as the synthetic data is based on general patterns and may not fully represent individual sentiments.
+Lack of Deep Semantic Analysis: LDA and K-means rely on word frequency and similarity, which limits their ability to capture complex sentiments or subtle nuances in feedback. These models may overlook deeper sentiment expressions or contextual cues that could provide additional insights into user satisfaction.
 
-Temporal Constraints: The survey data covers only one week, which may not reflect the full spectrum of user satisfaction across different periods, such as exams or holiday seasons. This short timeframe limits the model’s ability to generalize findings to other times of the year.
-
-Limited NLP Techniques: While LDA and K-means provided useful insights, more advanced NLP techniques (such as transformer-based models) could capture complex sentence structures and deeper meanings within responses.
+Simplified Sentiment Scoring: While the models group feedback by themes and similarity, they do not directly measure sentiment intensity or provide a detailed sentiment score for each response. As a result, we cannot fully capture the spectrum of user emotions or quantify satisfaction and dissatisfaction within each topic or cluster.
 
 ### Suggestions for Model Improvements
 
-Increase Data Collection: Gathering data over a longer period and from a larger audience would enhance model accuracy and better represent diverse user sentiments. Regular surveys could capture seasonal variations, such as increased demand during exams or Open House events.
+Expand Data Collection: Increasing the volume of survey responses over multiple time periods would enhance the representativeness of the models. Collecting feedback during different academic seasons (e.g., exam periods, orientation weeks) would capture diverse user experiences and reveal seasonal shifts in sentiment, leading to more accurate and generalizable topics and clusters.
 
-Integrate Sentiment Analysis: Adding sentiment analysis would quantify user satisfaction and dissatisfaction within each topic or cluster, providing a clearer measure of user attitudes.
+Refine Synthetic Data Generation Techniques: To improve the quality of synthetic data, consider using generative language models (such as GPT) to simulate realistic responses that more closely mimic actual user language and sentiment. This would provide more varied and authentic training data, enriching the topics and clusters produced by LDA and K-means.
 
-Explore Advanced NLP Models: Experimenting with transformer-based models, such as BERT, could improve topic modeling by capturing nuanced meaning and context in user feedback, enabling more accurate theme identification.
-
-Update Model Parameters Regularly: As more data becomes available, regularly tuning the model parameters (e.g., number of topics in LDA, number of clusters in K-means) would allow for continuous improvement in model accuracy and relevance.
-
-Refine Synthetic Data Generation: Improving the process for generating synthetic data, perhaps by using generative language models, would help ensure synthetic data better reflects the diversity and depth of actual user feedback.
-
+Optimize Model Parameters Regularly: As new data is collected, it would be beneficial to fine-tune model parameters, such as the number of topics in LDA and clusters in K-means. Regularly optimizing these settings based on new coherence and silhouette scores would ensure the models remain accurate and responsive to changing user feedback.
 
 
 ## Disclaimer
