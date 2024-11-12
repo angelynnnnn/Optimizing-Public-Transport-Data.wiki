@@ -19,7 +19,7 @@ Azmie Nurul Izzati
 
 Lee Zheng Xian Owen
 
-Teo Jing Kiat - Machine Learning Model Developer for User Behavior and Satisfaction, Docker Creation, Sentiment Analysis, and Wiki Creator
+Teo Jing Kiat - Machine Learning Model Developer for User Behavior and Satisfaction, Docker Creation, Sentiment Analysis, and Wiki Creation
 
 ### Subgroup B, focusing on System Optimization and Forecasting:
 
