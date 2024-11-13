@@ -52,6 +52,10 @@ Considering our dataset, we wanted to use a time-dependent model that caters to 
         - This might also be caused by the small sample size of 13355 used to train the model. 13355 total sample size -> average of 1907 unique bus demands in a day -> average of 238 unique bus demands in a day for each bus among all bus stops.
 
 
+![image](https://github.com/user-attachments/assets/ec1abfd5-49b8-4ae6-a0ee-c3ed8495fb16)
+MAE: 2.284301606922126
+![image](https://github.com/user-attachments/assets/06422941-397e-4abf-a463-141d0c7a6c14)
+
 
 
 ### Limitations of the Current Approach
