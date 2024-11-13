@@ -33,6 +33,7 @@ Considering our dataset, we wanted to use a time-dependent model that caters to 
 ### Model performance metrics and interpretation
 
 
+![image](https://github.com/user-attachments/assets/504a2e23-6549-4048-a701-b4ca26e14477)
 
 
 
