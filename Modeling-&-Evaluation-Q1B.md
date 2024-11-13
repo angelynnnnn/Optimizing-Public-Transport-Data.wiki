@@ -55,14 +55,13 @@ MAE: 2.284301606922126
 
 MAE: 3.170909090909091
 ![image](https://github.com/user-attachments/assets/06422941-397e-4abf-a463-141d0c7a6c14)
-MAE: 3.170909090909091
 
 
 ### Limitations of the Current Approach
 
-LSTM requires an input of the other variables before being able to predict the demand which led to the changes of variables from consumer-based ones to time-based variables such as hour, minute, and day of the week as additional factors.
+**Requirement for Predefined Input Variables:** LSTM models require a complete set of input variables for each prediction, meaning that all relevant factors must be provided before the model can generate demand forecasts. This necessitated a shift from consumer-based variables (e.g., survey responses about travel purpose or preferences) to more consistent, time-based variables (e.g., hour, minute, day of the week) to ensure compatibility. This change potentially limits the model’s ability to incorporate detailed consumer behavior factors, focusing instead on temporal patterns.
 
-Additionally, due to compatibility issues of LSTM and feature importance functions, we utilised another model to identify key factors influencing demand fluctuations.
+Lack of Compatibility with Feature Importance Methods: Due to compatibility issues of LSTM and feature importance functions, we utilised another model to identify key factors influencing demand fluctuations.
 
 Additionally, the current approach to forecasting demand for the NUS ISB bus service faces several limitations due to the characteristics of the dataset:
 
