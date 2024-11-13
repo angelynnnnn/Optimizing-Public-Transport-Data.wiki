@@ -8,7 +8,7 @@ Our goal is to forecast demand for the NUS Internal Shuttle Bus (ISB) service, i
 ### (b) Identify key factors influencing demand fluctuations. 
 
 ### Modeling techniques considered
-
+1. Long Short-Term Memory (LSTM): A type of recurrent neural network (RNN) specifically designed to handle sequences and time-dependent data. 
 
 ### Model selection criteria
 
