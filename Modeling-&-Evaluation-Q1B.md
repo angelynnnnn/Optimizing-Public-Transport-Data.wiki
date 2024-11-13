@@ -37,8 +37,9 @@ Considering our dataset, we wanted to use a time-dependent model that caters to 
 ### Model performance metrics and interpretation
 
 1. Plot Actual vs. Predicted Demand
-    - Can see that the model plots the dataset and follows the pattern of Actual Demand to a certain extent.
+    - We can see that the model plots the dataset and follows the pattern of Actual Demand to a certain extent.
 2. Mean Absolute Error (MAE) + Mean Absolute Percentage Error (MAPE)
+    - 
     
 
 ![image](https://github.com/user-attachments/assets/ec1abfd5-49b8-4ae6-a0ee-c3ed8495fb16)
