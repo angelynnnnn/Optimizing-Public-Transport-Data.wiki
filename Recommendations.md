@@ -20,12 +20,9 @@ While this assumption simplifies the model, we noted that future versions could 
 Forecasting Limitations:
 
 Our forecasting approach uses data from one semester to predict the next. This methodology is feasible within a research setting, but we recognize that real-world deployment would benefit from continuous data collection and semesterly model retraining. Regular updates and semesterly retraining would enable the model to adapt dynamically to shifts in demand.
-SQL Usage:
-
-Given the static nature of .csv files, we bypassed SQL for data manipulation and performed all transformations directly within Python. Using .py scripts for data processing and Docker for environment consistency enabled a streamlined workflow that avoided the need for a database, making the project lightweight and manageable without additional complexity.
 
 
-# Insights gained during 
+# Insights gained during project
 
 
 # Reflections on the team's approach and process
