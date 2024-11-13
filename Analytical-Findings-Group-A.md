@@ -11,6 +11,10 @@ After applying t-SNE to the data, we found that when segmenting the data based o
 5) Travelling to access campus facilities like the library or gym
 
 ### Needs and pain points
+
+As mentioned above, our data was not very varied. As such, we used box-plots
+To analyse each user segment's needs and pain points, I used box plots
+
 We found that those who are travelling to class are influenced by cost 
 
 ## Optional Question 1
