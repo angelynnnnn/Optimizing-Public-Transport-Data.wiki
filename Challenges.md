@@ -3,6 +3,8 @@ Several challenges influenced the data collection and modeling phases of this pr
 
 Limited Survey Duration: The survey spanned only one week, which restricts its ability to capture variations across the semester. Certain weeks, such as exam periods, may exhibit different user behaviors, making it difficult to generalize from a single week’s data.
 
+Limited representation of certain groups: The survey was mainly disseminated and completed by undergraduates in NUS, and as such, our data largely represents the experience of undergraduate students. Other groups, such as visitors, staff members, or graduate students, may not have their experiences accurately represented in our survey.
+
 Semester-Specific Applicability: The data collected primarily reflects usage during the academic semester, excluding summer and winter breaks when shuttle usage may vary significantly. This limits the model’s generalizability across the entire year, as demand patterns during breaks may not align with those observed during term time.
 
 Weekly Fluctuations in Shuttle Use: While the data provides insights applicable to most weeks, we expect significant behavioral changes during peak times like exams or events. This limitation suggests that more extensive, semester-long data collection would better capture fluctuations in crowdedness and wait times.
