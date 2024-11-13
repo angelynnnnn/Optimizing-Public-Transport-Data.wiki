@@ -26,11 +26,11 @@ In the collaborative phase, all team members actively contributed to the formula
 
 Lee Jing Hui Megan
 
-Guo Hong Yi
+[Guo Hong Yi](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q2B) - 
 
 Chan Mu Jie
 
-Angelyn Lee En Qi
+[Angelyn Lee En Qi](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q1B)
 
 
 # Quick Links to Key Section
