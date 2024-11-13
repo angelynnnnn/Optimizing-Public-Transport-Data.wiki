@@ -11,7 +11,7 @@ Group 12 (8Vengers) consists of two (4 people) subgroup. These are our Roles for
 In the collaborative phase, all team members actively contributed to the formulation and collection of [survey data ](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Data-Understanding). This phase involved designing, distributing, and refining the survey to ensure it captures key insights on user behavior, preferences, and pain points for the NUS campus shuttle bus service. The team also collaborated extensively to brainstorm and refine ideas for each subgroup’s tasks. This phase included discussions on how insights from one subgroup could inform and enhance the models of the other. By aligning each subgroup’s approach, the team aimed to create a more cohesive and comprehensive analysis that would address the project’s objectives from multiple angles.
 
 ## Specific Roles
-### Subgroup A, focusing on [User Behavior and Satisfaction Analysis](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Analytical-Findings):
+### Subgroup A, focusing on [User Behavior and Satisfaction Analysis](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Analytical-Findings-Group-A):
 
 [Lim Min Yi](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q1A)-
 
