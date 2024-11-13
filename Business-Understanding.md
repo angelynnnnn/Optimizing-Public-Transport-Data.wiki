@@ -12,6 +12,16 @@ NUS Internal Shuttle Bus Service: Responsible for shuttle operations, the transp
 
 Visitors and Tourists: Individuals visiting the campus for events, talks, or as tourists also rely on the shuttle service for convenient navigation and landmark sightseeing. Providing reliable and accessible transportation enhances their experience and supports the university’s reputation as a welcoming and organized institution.
 
+# Customers Analysis
+The primary customers include students, faculty, staff, and campus visitors, all of whom depend on the shuttle service to navigate the large university campus. These groups require efficient, reliable, and comfortable transportation to support their daily routines and campus activities.
+
+Customers seek a shuttle service with short wait times, sufficient seating capacity, timely arrivals, and routes that cover essential areas. Common pain points include overcrowding, unpredictable service, and long waiting times, especially during peak hours.
+
+NUS gathers user feedback through periodic surveys and online feedback platforms. To encourage participation, NUS occasionally provides incentives in the form of vouchers, randomly awarded to survey participants. This feedback helps identify key issues, such as service reliability and capacity shortages, which are then analyzed to guide improvements.
+
+Users experience the shuttle service through stages: waiting at stops, boarding, and transit to destinations. Service reliability and comfort at each stage impact overall satisfaction. Currently, inefficiencies in the system negatively affect this journey, often leading to frustration due to long wait times and overcrowding.
+
+
 # Success Criteria for the Project
 Reduction in Average Wait Times: A measurable decrease in wait times, particularly during peak hours, will indicate success.
 
