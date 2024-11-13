@@ -38,11 +38,7 @@ Considering our dataset, we wanted to use a time-dependent model that caters to 
 1. Plot Actual vs. Predicted Demand
     - Can see that the model plots the dataset and follows the pattern of Actual Demand to a certain extent.
 2. Mean Absolute Error (MAE) + Mean Absolute Percentage Error (MAPE)
-    - Issues faced:
-        - Due to limited data that we have obtained, most demand were either 0 or 1. This causes minor prediction deviations to have a relatively large impact on MAE and MAPE. 
-        - For instance, predicting a 2 instead of a 1 results in an absolute error of 1, which is significant when most values are low.
-        - This might also be caused by the small sample size of 13355 used to train the model. 13355 total sample size -> average of 1907 unique bus demands in a day -> average of 238 unique bus demands in a day for each bus among all bus stops.
-
+    
 
 ![image](https://github.com/user-attachments/assets/ec1abfd5-49b8-4ae6-a0ee-c3ed8495fb16)
 MAE: 2.284301606922126
@@ -51,6 +47,11 @@ MAE: 2.284301606922126
 
 
 ### Limitations of the Current Approach
+
+        - Due to limited data that we have obtained, most demand were either 0 or 1. This causes minor prediction deviations to have a relatively large impact on MAE and MAPE. 
+        - For instance, predicting a 2 instead of a 1 results in an absolute error of 1, which is significant when most values are low.
+        - This might also be caused by the small sample size of 13355 used to train the model. 13355 total sample size -> average of 1907 unique bus demands in a day -> average of 238 unique bus demands in a day for each bus among all bus stops.
+
 
 ### Suggestions for Model Improvements
 
