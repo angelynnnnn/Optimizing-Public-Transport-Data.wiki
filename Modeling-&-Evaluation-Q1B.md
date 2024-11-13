@@ -24,6 +24,7 @@ In selecting the model, the following criteria were prioritized:
 ### Detailed description of the chosen model(s)
 
 Considering our dataset, we wanted to use a time-dependent model that caters to multivariate data. The final model is an LSTM-based neural network structured as follows:
+
 **LSTM Layers:** Two layers with 50 units each to capture both short-term and long-term dependencies in the sequence data.
 
 **Dropout Layer:** A 0.1 dropout rate to prevent overfitting and improve generalization on unseen data.
