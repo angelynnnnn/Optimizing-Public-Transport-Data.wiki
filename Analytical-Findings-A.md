@@ -1,0 +1,44 @@
+## Optional Question 1
+
+Due to the limited dataset size, the findings derived from Latent Dirichlet Allocation (LDA) and K-means Clustering should be viewed as preliminary observations rather than definitive insights. With more data, we would expect these models to produce more reliable and robust themes.
+
+### General Observations
+The application of LDA and K-means clustering allowed us to segment user feedback into general sentiment patterns, but with limited data, these patterns are not conclusive. The feedback collected thus far points to potential areas of improvement, such as comfort and reliability, but a larger dataset would be needed to confirm these observations.
+![Screenshot 2024-11-13 011451](https://github.com/user-attachments/assets/d1a3ce08-700c-4f2b-a641-4d70f9fd4972)
+
+The histogram of sentiment scores shows the emotional tone across documents. Most sentiment scores are close to 0, indicating a largely neutral tone in the dataset. There is a slight skew towards positive sentiment, with several scores around 0.1 and a few up to 0.5. A few negative scores are present as well, but they are less frequent. This distribution suggests that while most responses are neutral, there is a mild tendency towards positive sentiment, with few responses expressing negative tones.
+
+![Screenshot 2024-11-13 014535](https://github.com/user-attachments/assets/e2a2d60f-7fa2-45f4-a3c8-2d5e4bb0e541)
+![Screenshot 2024-11-13 014559](https://github.com/user-attachments/assets/ae557a17-ccd2-4902-8064-5117eec24a24)
+
+Topic Distribution Analysis (LDA)
+
+Topic 1 emphasizes the need to address overcrowding during peak demand periods.
+
+Topic 2 highlights the need for greater capacity and more frequent buses to meet general demand.
+
+Topic 3 underscores the importance of adjusting schedules to accommodate high demand during exam periods.
+
+Topic 4 points to general dissatisfaction with bus crowdedness and limited service frequency across various times of day.
+
+These topics collectively illustrate a need for a flexible and responsive scheduling approach that aligns with both peak periods and seasonal demands, such as exams. Additionally, increasing overall capacity and frequency could address the persistent challenges with crowdedness and improve the overall shuttle experience for users.
+
+![Screenshot 2024-11-13 014543](https://github.com/user-attachments/assets/0445054c-5aa2-414c-95fa-23ef55eae84f)
+![Screenshot 2024-11-13 014606](https://github.com/user-attachments/assets/f5707f63-66be-4cce-a9dc-9c8b3442ba0f)
+
+
+
+
+Cluster Analysis (K-means)
+The analysis of these significant clusters reveals key insights into user needs:
+
+Cluster 1 emphasizes the need for increased capacity during peak hours.
+
+Cluster 2 highlights a desire for improved frequency to reduce daily overcrowding.
+
+Cluster 3 underscores the seasonal demand increase during exam periods, calling for a flexible service 
+schedule.
+
+Cluster 0 reflects a general demand for reliable, accessible bus services throughout the day.
+
+These findings point to a clear need for flexible scheduling that aligns with peak times and exam seasons, alongside a more frequent service schedule to tackle general overcrowding. Implementing these changes could lead to a more efficient and user-friendly shuttle service that better meets the needs of the university community.
