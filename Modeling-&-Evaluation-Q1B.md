@@ -31,7 +31,10 @@ Considering our dataset, we wanted to use a time-dependent model that caters to 
 
 **Output Layer:** A dense output layer with a single node for predicting the demand for each time step.
 
-**Custom Loss Function:** A custom loss function that penalizes negative predictions ensures realistic, non-negative predictions of demand. The model’s parameters, including batch size, number of epochs, and optimizer (Adam), were fine-tuned through cross-validation.
+**Custom Loss Function:** A custom loss function that penalizes negative predictions ensures realistic, non-negative predictions of demand. It uses Mean Squared Error as the backbone loss function.
+
+The model’s parameters, including batch size, number of epochs, and optimizer (Adam), were fine-tuned through cross-validation. 
+
 
 
 ### Model performance metrics and interpretation
@@ -39,23 +42,38 @@ Considering our dataset, we wanted to use a time-dependent model that caters to 
 1. Plot Actual vs. Predicted Demand
     - We can see that the model plots the dataset and follows the pattern of Actual Demand to a certain extent.
 2. Mean Absolute Error (MAE) + Mean Absolute Percentage Error (MAPE)
-    - 
-    
+    - We attempted to reduce the MAE by adjusting the parameters of the model such as the layers, epoch and units in the LSTM model. 
 
+
+**Predicted and Actual Demand for Each Bus Stop: D1**
+MAE: 2.284301606922126
 ![image](https://github.com/user-attachments/assets/ec1abfd5-49b8-4ae6-a0ee-c3ed8495fb16)
 MAE: 2.284301606922126
-![image](https://github.com/user-attachments/assets/06422941-397e-4abf-a463-141d0c7a6c14)
 
+**Predicted and Actual Demand for Each Bus Stop: A2**
+![image](https://github.com/user-attachments/assets/06422941-397e-4abf-a463-141d0c7a6c14)
+MAE: 3.170909090909091
 
 
 ### Limitations of the Current Approach
 
-        - Due to limited data that we have obtained, most demand were either 0 or 1. This causes minor prediction deviations to have a relatively large impact on MAE and MAPE. 
-        - For instance, predicting a 2 instead of a 1 results in an absolute error of 1, which is significant when most values are low.
-        - This might also be caused by the small sample size of 13355 used to train the model. 13355 total sample size -> average of 1907 unique bus demands in a day -> average of 238 unique bus demands in a day for each bus among all bus stops.
+LSTM requires an input of the other variables before being able to predict the demand which led to the changes of variables from consumer-based ones to time-based variables such as hour, minute, and day of the week as additional factors.
+
+Additionally, due to compatibility issues of LSTM and feature importance functions, we utilised another model to identify key factors influencing demand fluctuations.
+
+Additionally, the current approach to forecasting demand for the NUS ISB bus service faces several limitations due to the characteristics of the dataset:
+
+Low Demand Values: Most demand values in the dataset are either 0 or 1, which means that even minor deviations in predictions can have a relatively large impact on error metrics such as Mean Absolute Error (MAE) and Mean Absolute Percentage Error (MAPE). For example, predicting a value of 2 instead of 1 results in an absolute error of 1, which is significant relative to the small demand values.
+
+Sensitivity to Prediction Deviations: Because of the predominance of low values, standard error metrics may not accurately reflect the model’s predictive quality, as small deviations lead to relatively high percentage errors. This sensitivity can make the model’s performance appear poorer than it may actually be in practical terms.
+
+Limited Sample Size: The model was trained on a sample of 13,355 observations, which corresponds to an average of 1,907 unique bus demands across all stops per day, and approximately 238 unique demands per day for each bus across all stops. This limited data sample restricts the model’s ability to capture diverse demand patterns and reduces its generalizability to new data, especially for low-demand scenarios.
+
+These limitations suggest that while the model can provide baseline forecasts, its accuracy and reliability are constrained by data sparsity, which particularly affects predictions at the lower end of the demand scale.
 
 
 ### Suggestions for Model Improvements
+
 
 ### Disclaimer
 Due to the limited size of our survey response dataset, the evaluation metrics for different models may not provide fully accurate or reliable measures of model performance. While efforts were made to expand the dataset through synthetic data generation, the small number of initial responses restricts the models’ ability to capture the full range of user behavior and sentiment patterns.
