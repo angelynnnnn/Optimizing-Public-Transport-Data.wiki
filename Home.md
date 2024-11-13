@@ -28,7 +28,7 @@ In the collaborative phase, all team members actively contributed to the formula
 
 [Guo Hong Yi](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q2B) - 
 
-[Chan Mu Jie](https://www.canva.com/design/DAGWVdGWDJ0/oBdlp_V97JpjKFqkbqtZeg) -
+[Chan Mu Jie](https://www.canva.com/design/DAGWVdGWDJ0/oBdlp_V97JpjKFqkbqtZeg/edit) -
 
 [Angelyn Lee En Qi](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q1B) -
 
