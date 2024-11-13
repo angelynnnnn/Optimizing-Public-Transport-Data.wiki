@@ -47,6 +47,8 @@ Satisfaction Metrics: Ratings on frequency, punctuality, cleanliness, safety, an
 
 Pain Points: Specific user frustrations with bus overcrowding, long waiting times, and service frequency.
 
+Influencing Factors: Factors that influence uses to use the ISB service.
+
 Additional Features: Variables capturing user preferences, such as desired service improvements, issues with information quality, and seasonal changes in service.
 
 Each of these steps contributed to a dataset that is both representative of the university community’s shuttle usage and robust enough to support machine learning analysis.
