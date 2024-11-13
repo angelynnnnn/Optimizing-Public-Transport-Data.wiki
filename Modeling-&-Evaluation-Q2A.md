@@ -15,17 +15,20 @@ To perform my task of segmenting users and finding their unique needs and pain p
 
 # Modeling Techniques Considered
 
-PCA reduction:
+Principal component analysis (PCA): A linear dimension reduction technique. The data is transformed onto a new coordinate system, where the directions (principal components) that capture the greatest variation in the data are clearly identifiable.
 
-t-sne:
+t-distributed stochastic neighbor embedding (t-SNE): A statistical technique for visualizing high-dimensional data by assigning each data point a position on a two-dimensional or three-dimensional map.
 
-K-Means clustering:
+K-Means clustering: A technique derived from signal processing called vector quantization, which seeks to divide n observations into k clusters, where each observation is assigned to the cluster with the closest mean (centroid or cluster center), acting as the representative or prototype of that cluster.
 
-Box plot
+Box plot: a method for demonstrating visually the locality and groups of numerical data through their quartiles.
     
 
-Model Selection criteria
+# Model Selection criteria
+I wanted to select models where the results could be interpreted easily. However, the data had a lot of features, making my data very high-dimensional, especially after doing one-hot encoding for nominal categories.
+
+PCA and t-SNE both involved reducing high-dimensional data. PCA aims to capture as much inform
 
 
+# Detailed Description of the chosen Models
 
-Detailed Description of the chosen Models
