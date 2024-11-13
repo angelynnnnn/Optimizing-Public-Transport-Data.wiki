@@ -1,3 +1,18 @@
+## Question 2
+
+As our data collected was small and did not have equal number of responses from different demographics, the synthetic data generated from it may also not be representative of the population in NUS. With more accurate data, there may be other features where users could be better segmented and have more distinct and varied needs and pain points.
+
+### User Segmentation
+After applying t-SNE to the data, we found that when segmenting the data based on the feature 'primary_purpose', which indicated the users' primary purpose of travel, the clusters looked most distinct. Hence, users can be segmented into 5 groups, which are:
+1) Travelling to attend class
+2) Travelling to attend work
+3) Travelling to food establishments
+4) Travelling to attend extracurriculars
+5) Travelling to access campus facilities like the library or gym
+
+### Needs and pain points
+We found that those who are travelling to class are influenced by cost 
+
 ## Optional Question 1
 
 Due to the limited dataset size, the findings derived from Latent Dirichlet Allocation (LDA) and K-means Clustering should be viewed as preliminary observations rather than definitive insights. With more data, we would expect these models to produce more reliable and robust themes.
