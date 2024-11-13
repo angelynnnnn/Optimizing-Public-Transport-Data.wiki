@@ -9,8 +9,8 @@ Our goal is to forecast demand for the NUS Internal Shuttle Bus (ISB) service, i
 
 ### Modeling techniques considered
 1. Long Short-Term Memory (LSTM): A type of recurrent neural network (RNN) specifically designed to handle sequences and time-dependent data. 
-2. ARIMA
-3. Random Forest
+2. Autoregressive Integrated Moving Average (ARIMA): A widely used statistical model for time series forecasting, particularly suited to data with trends and seasonality.
+3. Random Forest: An ensemble learning method that builds multiple decision trees and combines their outputs for more accurate predictions.
 
 Ultimately, LSTM was chosen for its effectiveness in handling time-dependent patterns and ability to handle multiple features in a bus network context.
 
