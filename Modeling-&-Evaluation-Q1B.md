@@ -46,11 +46,14 @@ The model’s parameters, including batch size, number of epochs, and optimizer 
 
 
 **Predicted and Actual Demand for Each Bus Stop: D1**
+
 MAE: 2.284301606922126
 ![image](https://github.com/user-attachments/assets/ec1abfd5-49b8-4ae6-a0ee-c3ed8495fb16)
-MAE: 2.284301606922126
+
 
 **Predicted and Actual Demand for Each Bus Stop: A2**
+
+MAE: 3.170909090909091
 ![image](https://github.com/user-attachments/assets/06422941-397e-4abf-a463-141d0c7a6c14)
 MAE: 3.170909090909091
 
