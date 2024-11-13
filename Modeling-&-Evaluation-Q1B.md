@@ -6,6 +6,9 @@ Our goal is to forecast demand for the NUS Internal Shuttle Bus (ISB) service, i
 ### (a) Develop a demand forecasting model using historical data and survey responses. 
 
 ### (b) Identify key factors influencing demand fluctuations. 
+![image](https://github.com/user-attachments/assets/18bc8e3a-09bf-4c54-bb2f-a03b41986666)
+
+
 ![image](https://github.com/user-attachments/assets/504a2e23-6549-4048-a701-b4ca26e14477)
 
 ### Modeling techniques considered
@@ -30,13 +33,23 @@ In selecting the model, the following criteria were prioritized:
 
 Considering our dataset, we wanted to use a time-dependent model that caters to multivariate data. The final model is an LSTM-based neural network structured as follows:
 **LSTM Layers:** Two layers with 50 units each to capture both short-term and long-term dependencies in the sequence data.
+
 **Dropout Layer:** A 0.1 dropout rate to prevent overfitting and improve generalization on unseen data.
+
 **Output Layer:** A dense output layer with a single node for predicting the demand for each time step.
+
 **Custom Loss Function:** A custom loss function that penalizes negative predictions ensures realistic, non-negative predictions of demand. The model’s parameters, including batch size, number of epochs, and optimizer (Adam), were fine-tuned through cross-validation.
 
 
 ### Model performance metrics and interpretation
 
+1. Plot Actual vs. Predicted Demand
+    - Can see that the model plots the dataset and follows the pattern of Actual Demand to a certain extent.
+2. Mean Absolute Error (MAE) + Mean Absolute Percentage Error (MAPE)
+    - Issues faced:
+        - Due to limited data that we have obtained, most demand were either 0 or 1. This causes minor prediction deviations to have a relatively large impact on MAE and MAPE. 
+        - For instance, predicting a 2 instead of a 1 results in an absolute error of 1, which is significant when most values are low.
+        - This might also be caused by the small sample size of 13355 used to train the model. 13355 total sample size -> average of 1907 unique bus demands in a day -> average of 238 unique bus demands in a day for each bus among all bus stops.
 
 
 
