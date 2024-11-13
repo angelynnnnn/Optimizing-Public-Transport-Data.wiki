@@ -13,6 +13,7 @@
 - [8. Deployment](Deployment)
 - [9. Technical Implementation](Technical-Implementation)
 - [10. Analytical Findings](Analytical-Findings)
+- [10. Analytical Findings Group B](Analytical-Findings)
 - [11. Recommendations](Recommendations)
 - [12. Future Work](Future-Work)
 - [13. Lessons Learned](Lessons-Learned)
