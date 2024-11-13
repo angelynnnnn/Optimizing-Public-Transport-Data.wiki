@@ -13,7 +13,7 @@ In the collaborative phase, all team members actively contributed to the formula
 ## Specific Roles
 ### Subgroup A, focusing on User Behavior and Satisfaction Analysis:
 
-[Azmie Nurul Izzati](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q1A) -
+[Azmie Nurul Izzati](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q1A) - Classified user's overall satisfaction level, Discovered key factors affecting user satisfaction level, Proposed metrics for user satisfaction over time, Cleaned raw data
 
 [Lim Minyi](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q2A) - Segmented users and found their unique needs and pain points, cleaned data
 
