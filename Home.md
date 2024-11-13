@@ -19,7 +19,7 @@ Azmie Nurul Izzati
 
 Lee Zheng Xian Owen
 
-Teo Jing Kiat - Machine Learning Model Developer for User Behavior and Satisfaction, Docker Creation, Sentiment Analysis, and Wiki Creation
+Teo Jing Kiat - Machine Learning Model Developer for User Behavior and Satisfaction, Docker Creation, Open ended [Sentiment Analysis](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q1-Optional), and Wiki Creation
 
 ### Subgroup B, focusing on System Optimization and Forecasting:
 
