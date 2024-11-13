@@ -22,7 +22,7 @@ To effectively track user satisfaction over time, I focused on metrics related t
 
 For the feature with the highest importance, which is bus route coverage, examples of metrics to track user satisfaction includes:
 
-* Percentage of Coverage for Key Campus Locations: Measure the extent to which high-traffic campus areas (e.g., lecture halls, dormitories, libraries, dining facilities) are covered by the bus routes. Aim for nearly 100% accessibility to key areas to ensure convenience for students and faculty.
+* Percentage of Coverage for Key Campus Locations: Measure the extent to which high-traffic campus areas (e.g., lecture halls, dormitories, libraries, dining facilities) are covered by the bus routes. The aim would be to achieve nearly 100% accessibility to key areas to ensure convenience for students and faculty.
 
 * Average Walking Distance to Nearest Bus Stop: Calculate the average walking distance between major campus facilities and the nearest bus stop. Reducing this distance increases accessibility and minimizes delays for students on tight schedules.
 
@@ -31,19 +31,15 @@ For the feature with the highest importance, which is bus route coverage, exampl
 
 For the punctuality of campus bus services:
 
-* On-Time Arrival and Departure Percentage: Monitor the punctuality of campus buses by calculating the percentage of routes that start and end on time. Given that students and staff may have back-to-back commitments, timeliness is crucial for maintaining satisfaction.
+* On-Time Arrival and Departure Percentage: Monitor the punctuality of campus buses by calculating the percentage of routes that start and end on time. Given that students and staff may have back-to-back commitments and exams all at the same location, bus punctuality is crucial for maintaining satisfaction.
 
-* Average Delay Time for Routes: This metric assesses how late buses are if they do run behind schedule. Aiming for minimal delays, especially during peak class transition periods, helps ensure users are not late for classes or meetings.
+* Average Delay Time for Routes: This metric assesses how late buses are if they do run behind schedule. Aiming for minimal delays, especially during peak class transition periods, helps ensure users are not late for classes, meetings or exams.
 
 * User-Reported Punctuality Satisfaction: Periodically collect user feedback on perceived punctuality, especially during transition periods between classes. This direct feedback can uncover specific time slots or routes that may need more frequent buses or shorter wait times.
 
 
 For safety and crowdedness:
 
-* Safety Incident Rate per Passenger Trip: Monitor and document any incidents (e.g., accidents, technical issues, or security-related events). A low incident rate fosters a sense of security, critical in a setting where students and faculty expect a safe campus environment.
+* Safety Incident Rate per Passenger Trip: Monitor and document any incidents (e.g., accidents, technical issues, or security-related events) or any problem they may face with regards to their safety (e.g., unsafe driving, injuries in the bus, harrasment). A low incident rate fosters a sense of security, critical in a setting where students and faculty expect a safe campus environment.
 
 * Peak and Off-Peak Ridership Comparison: Compare ridership levels at peak hours (e.g., early morning and post-class times) and off-peak hours. Identifying the busiest routes and times can help optimize bus deployment and frequency to prevent overcrowding during high-demand periods.
-
-
-
-
