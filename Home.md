@@ -24,13 +24,13 @@ In the collaborative phase, all team members actively contributed to the formula
 
 ### Subgroup B, focusing on System Optimization and Forecasting analysis:
 
-Lee Jing Hui Megan
+[Lee Jing Hui Megan](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q3B) -
 
 [Guo Hong Yi](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q2B) - 
 
-Chan Mu Jie
+[Chan Mu Jie](https://www.canva.com/design/DAGWVdGWDJ0/oBdlp_V97JpjKFqkbqtZeg) -
 
-[Angelyn Lee En Qi](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q1B)
+[Angelyn Lee En Qi](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q1B) -
 
 
 # Quick Links to Key Section
