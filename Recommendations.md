@@ -26,3 +26,7 @@ Our forecasting approach uses data from one semester to predict the next. This m
 
 
 # Reflections on the team's approach and process
+
+Our team deviated slightly from the Data Science Lifecycle. We did not go in depth into the business understanding aspect when we started on our project, which proved costly for the later steps. We focused on answering the business questions provided, which was technical in nature, instead of addressing the current issues stakeholders face and how our models can benefit them. As a result, our project's success was not measurable. This could have been mitigated by clearly defining the objectives and success criteria of the case study at the beginning of the project, so that we can focus on fulfilling these criteria in each step of the process. 
+
+If we had done so, we would have created a survey that could collect all the data we needed for our analysis and modelling. Instead, our survey data was not comprehensive and we had to work around the limitations of our data, which results in inaccuracies in synthetic data being generated and our prediction models. This tells us the importance of integration of different components in the Data Science Process Lifecycle, and that there will be a trickle-down effect as the project progresses. 
