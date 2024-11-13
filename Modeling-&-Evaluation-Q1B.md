@@ -3,9 +3,6 @@
 Our goal is to forecast demand for the NUS Internal Shuttle Bus (ISB) service, identifying patterns in passenger demand across various times, routes, and locations within the campus. By understanding fluctuations and peak periods, this model aims to improve resource allocation and provide actionable insights for optimizing the ISB bus service at NUS.
 
 
-### (a) Develop a demand forecasting model using historical data and survey responses. 
-
-
 ### Modeling techniques considered
 1. Long Short-Term Memory (LSTM): A type of recurrent neural network (RNN) specifically designed to handle sequences and time-dependent data. 
 2. Autoregressive Integrated Moving Average (ARIMA): A widely used statistical model for time series forecasting, particularly suited to data with trends and seasonality.
