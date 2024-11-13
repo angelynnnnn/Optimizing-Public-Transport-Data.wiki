@@ -28,7 +28,11 @@ In selecting the model, the following criteria were prioritized:
 
 ### Detailed description of the chosen model(s)
 
-Considering our dataset, we wanted to use a time-dependent model that caters to multivariate data.
+Considering our dataset, we wanted to use a time-dependent model that caters to multivariate data. The final model is an LSTM-based neural network structured as follows:
+**LSTM Layers:** Two layers with 50 units each to capture both short-term and long-term dependencies in the sequence data.
+**Dropout Layer:** A 0.1 dropout rate to prevent overfitting and improve generalization on unseen data.
+**Output Layer:** A dense output layer with a single node for predicting the demand for each time step.
+**Custom Loss Function:** A custom loss function that penalizes negative predictions ensures realistic, non-negative predictions of demand. The model’s parameters, including batch size, number of epochs, and optimizer (Adam), were fine-tuned through cross-validation.
 
 
 ### Model performance metrics and interpretation
