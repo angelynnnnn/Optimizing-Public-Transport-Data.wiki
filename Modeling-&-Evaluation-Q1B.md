@@ -61,21 +61,26 @@ MAE: 3.170909090909091
 
 **Requirement for Predefined Input Variables:** LSTM models require a complete set of input variables for each prediction, meaning that all relevant factors must be provided before the model can generate demand forecasts. This necessitated a shift from consumer-based variables (e.g., survey responses about travel purpose or preferences) to more consistent, time-based variables (e.g., hour, minute, day of the week) to ensure compatibility. This change potentially limits the model’s ability to incorporate detailed consumer behavior factors, focusing instead on temporal patterns.
 
-Lack of Compatibility with Feature Importance Methods: Due to compatibility issues of LSTM and feature importance functions, we utilised another model to identify key factors influencing demand fluctuations.
+**Lack of Compatibility with Feature Importance Methods:** Due to compatibility issues of LSTM and feature importance functions, we utilised another model to identify key factors influencing demand fluctuations.
 
 Additionally, the current approach to forecasting demand for the NUS ISB bus service faces several limitations due to the characteristics of the dataset:
 
-Low Demand Values: Most demand values in the dataset are either 0 or 1, which means that even minor deviations in predictions can have a relatively large impact on error metrics such as Mean Absolute Error (MAE) and Mean Absolute Percentage Error (MAPE). For example, predicting a value of 2 instead of 1 results in an absolute error of 1, which is significant relative to the small demand values.
+**Low Demand Values:** Most demand values in the dataset are either 0 or 1, which means that even minor deviations in predictions can have a relatively large impact on error metrics such as Mean Absolute Error (MAE) and Mean Absolute Percentage Error (MAPE). For example, predicting a value of 2 instead of 1 results in an absolute error of 1, which is significant relative to the small demand values.
 
-Sensitivity to Prediction Deviations: Because of the predominance of low values, standard error metrics may not accurately reflect the model’s predictive quality, as small deviations lead to relatively high percentage errors. This sensitivity can make the model’s performance appear poorer than it may actually be in practical terms.
+**Sensitivity to Prediction Deviations:** Because of the predominance of low values, standard error metrics may not accurately reflect the model’s predictive quality, as small deviations lead to relatively high percentage errors. This sensitivity can make the model’s performance appear poorer than it may actually be in practical terms.
 
-Limited Sample Size: The model was trained on a sample of 13,355 observations, which corresponds to an average of 1,907 unique bus demands across all stops per day, and approximately 238 unique demands per day for each bus across all stops. This limited data sample restricts the model’s ability to capture diverse demand patterns and reduces its generalizability to new data, especially for low-demand scenarios.
+**Limited Sample Size:** The model was trained on a sample of 13,355 observations, which corresponds to an average of 1,907 unique bus demands across all stops per day, and approximately 238 unique demands per day for each bus across all stops. This limited data sample restricts the model’s ability to capture diverse demand patterns and reduces its generalizability to new data, especially for low-demand scenarios.
 
 These limitations suggest that while the model can provide baseline forecasts, its accuracy and reliability are constrained by data sparsity, which particularly affects predictions at the lower end of the demand scale.
 
 
 ### Suggestions for Model Improvements
 
+**Expand Dataset with Additional Data Sources:** Collect more data points to increase the robustness of the model. For instance, use external sources to enrich the dataset with variables like weather, traffic conditions, or calendar events, which could help the model better capture demand fluctuations.
+
+**Feature Engineering for Seasonal and Contextual Patterns:** Add features that capture specific recurring trends, such as semester breaks, examination periods, or campus events, to help the model better understand cyclical demand patterns.
+
+**Regularly Retrain the Model:** To maintain accuracy, set up a process for periodic retraining with recent data, especially if demand patterns change over time due to new factors, policies, or semester schedules. This keeps the model updated and able to adapt to shifts in demand.
 
 ### Disclaimer
 Due to the limited size of our survey response dataset, the evaluation metrics for different models may not provide fully accurate or reliable measures of model performance. While efforts were made to expand the dataset through synthetic data generation, the small number of initial responses restricts the models’ ability to capture the full range of user behavior and sentiment patterns.
