@@ -34,4 +34,27 @@ Angelyn Lee En Qi
 
 # Quick Links to Key Section
 
-(Fill this up When other Wiki sections are done)
+🚀 [Business Understanding ](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Business-Understanding)
+
+Explore the core challenges NUS shuttle services face and the objectives driving our project to deliver streamlined, efficient campus transportation.
+
+🚧 [Challenges](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Challenges)
+
+Dive into the data and logistical challenges we encountered, and see how we navigated through data limitations and assumptions to shape our solution.
+
+
+📊[Analytical Finding ](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Analytical-Findings)
+
+Discover the insights revealed by our data analysis and models, answering key questions and informing targeted improvements in shuttle services.
+
+
+🎓[Lesson learned](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Lessons-Learned)
+
+Reflect with us on the process, challenges overcome, and valuable lessons gained, offering guidance for future transport optimization projects.
+
+
+💻[Technical Implementation](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Technical-Implementation)
+
+A behind-the-scenes look at our tech stack, repository structure, setup instructions, and code standards, making this project both robust and replicable in your own local !
+
+
