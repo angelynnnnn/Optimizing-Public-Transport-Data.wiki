@@ -12,20 +12,22 @@ Our goal is to forecast demand for the NUS Internal Shuttle Bus (ISB) service, i
 2. Autoregressive Integrated Moving Average (ARIMA): A widely used statistical model for time series forecasting, particularly suited to data with trends and seasonality.
 3. Random Forest: An ensemble learning method that builds multiple decision trees and combines their outputs for more accurate predictions.
 
-Ultimately, LSTM was chosen for its effectiveness in handling time-dependent patterns and ability to handle multiple features in a bus network context.
+Ultimately, **LSTM** was chosen for its effectiveness in handling time-dependent patterns and ability to handle multiple features in a bus network context.
 
 ### Model selection criteria
 
-Considering our dataset, we wanted to use a time-dependent model that caters to multivariate data. 
+In selecting the model, the following criteria were prioritized:
 
-**Time Series Data Handling:** Demand forecasting for public transport requires learning patterns over time (daily, weekly, or seasonal variations). LSTM networks are designed to capture such long-term dependencies and trends better than standard regression or traditional neural networks.
+**Time Series Data Handling:** Forecasting demand requires the model to recognize patterns over time, such as daily and weekly fluctuations. 
 
-**Memory of Past Information:** LSTMs have memory cells that allow them to retain information over long sequences, making them well-suited for sequential data where previous time points influence future points. This capability is particularly useful in public transport demand, where demand on a given day might depend on previous patterns, such as workweek trends or seasonal changes.
+**Memory of Past Information:** Since demand on a given day may relate to previous days or weeks, the model needs to retain relevant information over sequences, particularly for recognizing recurring trends. For example, demand for public transport often follows certain repeating patterns, such as higher demand on weekdays and lower demand on weekends, or specific peak hours during the day. Additionally, certain recurring events, like exams or holidays, may cause predictable shifts in demand.
 
-**Ability to handle Multivariate data:** By using multiple features, LSTMs can capture the interdependencies between various variables. For instance, in public transport, demand can depend on the time of day, day of the week, and even weather conditions. The LSTM can analyze how these features affect demand both individually and in combination with one another.
+**Ability to Handle Multivariate Data:** Since demand for the ISB service is influenced by multiple factors (e.g., time of day, day of the week, weather), the model needed to handle multivariate inputs and understand how these features interact.
 
 
 ### Detailed description of the chosen model(s)
+
+Considering our dataset, we wanted to use a time-dependent model that caters to multivariate data.
 
 
 ### Model performance metrics and interpretation
