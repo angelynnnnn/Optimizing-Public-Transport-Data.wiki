@@ -13,11 +13,11 @@ In the collaborative phase, all team members actively contributed to the formula
 ## Specific Roles
 ### Subgroup A, focusing on [User Behavior and Satisfaction Analysis](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Analytical-Findings-Group-A):
 
-[Lim Min Yi](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q1A)-
+[Lim Min Yi](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q1A) -
 
-[Azmie Nurul Izzati](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q2A)-
+[Azmie Nurul Izzati](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q2A) -
 
-[Lee Zheng Xian Owen](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q3A)-
+[Lee Zheng Xian Owen](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q3A) -
 
 [Teo Jing Kiat](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q1-Optional) - Machine Learning Model Developer for User Behavior and Satisfaction, Docker Creation, Open ended feedback Sentiment Analysis, and Wiki Creation
 
