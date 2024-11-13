@@ -6,6 +6,7 @@ Our goal is to forecast demand for the NUS Internal Shuttle Bus (ISB) service, i
 ### (a) Develop a demand forecasting model using historical data and survey responses. 
 
 ### (b) Identify key factors influencing demand fluctuations. 
+![image](https://github.com/user-attachments/assets/504a2e23-6549-4048-a701-b4ca26e14477)
 
 ### Modeling techniques considered
 1. Long Short-Term Memory (LSTM): A type of recurrent neural network (RNN) specifically designed to handle sequences and time-dependent data. 
@@ -33,7 +34,6 @@ Considering our dataset, we wanted to use a time-dependent model that caters to 
 ### Model performance metrics and interpretation
 
 
-![image](https://github.com/user-attachments/assets/504a2e23-6549-4048-a701-b4ca26e14477)
 
 
 
@@ -43,8 +43,4 @@ Considering our dataset, we wanted to use a time-dependent model that caters to 
 
 ### Disclaimer
 Due to the limited size of our survey response dataset, the evaluation metrics for different models may not provide fully accurate or reliable measures of model performance. While efforts were made to expand the dataset through synthetic data generation, the small number of initial responses restricts the models’ ability to capture the full range of user behavior and sentiment patterns.
-
-
-[image](https://github.com/user-attachments/assets/4fabeb3d-ac80-412d-895a-91b06368f19f)
-
 
