@@ -1,7 +1,5 @@
 # Area for Further Research 
 
-Exploration of Long-Term Behavioral Patterns:
-
 Conduct longitudinal studies to observe changes in shuttle usage patterns over several semesters or even years. This would help capture trends influenced by academic schedules, seasonal events, and changing student populations.
 Investigate external factors affecting shuttle demand, such as weather patterns or off-campus events, to understand how these may impact shuttle usage.
 Impact of Real-Time Data on Demand Prediction:
@@ -15,7 +13,6 @@ Research how sentiment analysis of user feedback correlates with shuttle usage d
 
 # Potential Enhancement to Current Solution 
 
-Extended Data Collection:
 
 Semester-Long Surveys: Expand data collection to cover an entire semester or academic year to capture weekly fluctuations and semester-specific behaviors, like exam periods or holiday breaks. This would provide a more comprehensive dataset, reducing the reliance on assumptions and improving the generalizability of the model.
 Real-Time Data Integration: Introduce real-time data feeds from shuttle tracking and user activity, allowing for responsive demand prediction and potentially enabling on-demand shuttle service adjustments.
