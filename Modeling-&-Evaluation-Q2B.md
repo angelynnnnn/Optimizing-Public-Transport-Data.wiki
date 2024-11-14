@@ -14,7 +14,7 @@ We have determined that the most important features that defines user satisfacti
 
 In our algorithm, we remodeled punctuality into the time spent waiting for the buses, as we would require real-time data on the time differential between each buses' expected arrival time and actual arrival time at each bus stops, or survey data which tells us how long users had to wait after the expected arrival time, which we did not collect. We also remodeled safety into the crowdedness of the bus stops, which can give an indication of how packed the bus will be after users board the bus. This crowdedness data can be determined from the predicted demand.
 
-### Calculation of priority score
+### Calculation of Priority Score
 
 The priority score seeks to tell us which bus stops are the busiest, hence the express route will serve these bus stops. 
 
@@ -28,11 +28,15 @@ If there are more people waiting at the bus stop, a larger weight will be given.
 
 ### Limitations of current approach
 
-**Limited factors considered**
-
-The priority score is currently calculated only based on waiting time and crowdedness of the bus stops, and other factors such as accessibility and connectivity are not being considered. 
+**Limited factors considered**: The priority score is currently calculated only based on waiting time and crowdedness of the bus stops, and other factors such as connectivity are not being considered. While efficiency can be improved by addressing waiting time and crowdedness, these other factors can help to determine whether a new bus route should serve the bus stop.
 
 **Dependence on predicted demand data**
 The calculations of scores are highly dependent on the demand provided by the prediction model. If the model is inaccurate, it could lead to inaccuracies in the priority scores. For example, if the demand for bus K at Kent Vale is wrongly predicted to be higher than actual, the number of man-minutes spent waiting will be skewed, which the algorithm will wrongly determine that Kent Vale has a high priority score, when in fact the actual demand for it is low. 
 
-### Suggestions for model improvement
+### Suggestions for Model Improvement
+
+**Leverage advanced optimization techniques**: We can consider optimization methods such as genetic algorithms to optimize stop selection and route configuration. These methods can efficiently explore large solution spaces and find near-optimal routes with complex criteria.
+
+**Integration with other public transportation modes**: We can assign higher weights to bus stops that are in close proximity to public bus stops or MRT stations, as it improves the overall connectivity of the network.
+
+**Conduct sensitivity analysis**: We can test how changes in the priority scoring criteria affect the express route structure, so that we can identify which factors are the most influential and can fine-tune the weights.
