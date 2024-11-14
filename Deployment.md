@@ -23,10 +23,3 @@ Container Updates: Periodically rebuild the Docker container with updated depend
 
 # Scaling for Production
 
-For deploying on a larger scale or as part of a cloud solution:
-
-Consider using a cloud platform like AWS, GCP, or Azure to host the Docker container.
-
-Set up auto-scaling and monitoring to handle higher loads, especially if real-time predictions are required.
-
-Implement API endpoints for predictions to allow other applications or stakeholders to access model results.
