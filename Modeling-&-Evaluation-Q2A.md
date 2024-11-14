@@ -25,7 +25,7 @@ We considered using bar graphs to compare the mean rankings of each feature amon
 
 Hence, we chose to use t-SNE and boxplots.
 
-# Detailed Description of the chosen Models
+## Detailed Description of the chosen Models
 The goal of t-SNE is to reduce the number of dimensions of a dataset while preserving the local structure of the data. This means that t-SNE tries to preserve local relationships, meaning that points that are close in the high-dimensional space should remain close in the lower-dimensional space. However, it distorts global relationships: Unlike some other methods. The distances between points in the lower-dimensional space are more focused on local similarities, rather than exact pairwise distances or clusters.
 
 Before running t-SNE, we encoded the categorical data and standardised all of the data, and set the perplexity value to 30. After applying t-SNE, we were able to visualise clusters in a 2-dimensional space. However, since the t-SNE axes do not have a specific meaning, we tried to find out what the clusters are distinguished on by colour-coding features, one at a time, and seeing if the colour of the clusters are distinct. The feature that made the clusters look the most distinct is the users' primary purpose of travel.
@@ -42,9 +42,14 @@ For boxplots, the key components are the median (the central line), the interqua
 # Evaluation
 
 ## Evaluation of model performance against business objectives
-To find out each user segment's needs and pain points, we asked users to rank their priorities, features affecting satisfaction, and features that influence them to use the ISB service. Hence, the data features we analysed was numerical. We wanted to see how the rankings differed across different user segments to identify any needs or pain points.
+Our objective was to identify different user segments utilizing the ISB service and to understand their unique needs and pain points. By employing t-SNE, we were able to visualize clusters within our dataset. When we applied color-coding based on the feature ‘primary_purpose’ - which represents the users’ main reason for travel — we observed that the clusters seemed to align with different travel purposes, suggesting that t-SNE effectively highlighted underlying patterns in user behavior.
+
+To further explore each user segment’s needs and pain points, we analyzed user rankings for their priorities, satisfaction factors, and the features that influence them to choose the ISB service. Our goal was to determine how these rankings varied across different user segments. Using boxplots, we observed that the range of rankings differed among user groups, revealing that each segment has distinct needs and challenges. This allowed us to identify specific areas of focus to improve the service for each user segment.
 
 ## Limitations of the current approach
+t-SNE is sensitive to parameter changes, and different runs can lead to slightly different visualizations each time. For our group, changing the perplexity hyperparameter did not lead to much differences in the output of t-SNE. However, this may not always be the case. Additionally, it may be tedious to apply the method of colour-coding different features to see which feature made the clusters look most distinct when there are a lot of features.
+
+For boxplots, ff the data is bimodal or multimodal (i.e., has multiple peaks), a boxplot might not capture this effectively. It only shows the central tendency and the interquartile range, so different clusters or modes within the data can be hidden. Boxplots also do not provide information about the density or shape of the data within each range. For example, a boxplot will not show whether most data points are clustered near the median or spread out evenly across the quartiles.
 
 ## Suggestions for model improvements
 
