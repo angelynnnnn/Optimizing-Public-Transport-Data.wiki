@@ -25,9 +25,9 @@ Box plot: a method for demonstrating visually the locality and groups of numeric
     
 
 # Model Selection criteria
-I wanted to select models where the results could be interpreted easily. However, the data had a lot of features, making my data very high-dimensional, especially after doing one-hot encoding for nominal categories.
+We wanted to select models where the results could be interpreted easily. However, the data had a lot of features, making our data very high-dimensional, especially after doing one-hot encoding for nominal categories.
 
-PCA and t-SNE both involved reducing high-dimensional data. PCA aims to capture as much inform
+PCA and t-SNE both involved reducing high-dimensional data. PCA aims to capture as much variance.
 
 
 # Detailed Description of the chosen Models
