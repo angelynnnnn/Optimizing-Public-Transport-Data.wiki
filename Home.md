@@ -28,7 +28,7 @@ In the collaborative phase, all team members actively contributed to the formula
 
 [Guo Hongyi](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q2B) - Optimization model, simulation
 
-[Chan Mu Jie](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q1C) -
+[Chan Mu Jie](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q1C) - Optimized capacity allocation, Simulation
 
 [Angelyn Lee En Qi](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q1B) -
 
