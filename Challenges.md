@@ -16,5 +16,3 @@ Dependency on Module Locations and Availability: Shuttle usage is closely tied t
 Assumptions on Consistency in Boarding and Housing Locations: We assume that class and housing locations remain stable (e.g., a student living near KR MRT continues boarding there). This assumption simplifies modeling, but real-life implementation would require regular updates to capture changes in where users live or attend classes.
 
 Forecasting Limitations: Currently, the data from one semester is used to train the model for forecasting the next semester’s demand. However, model inputs must be updated each semester to improve accuracy in subsequent forecasts. This approach is feasible within a research context, though practical implementation would require continuous data collection and model retraining.
-
-SQL Usage: Given the static nature of our data files (stored as .csv), SQL was not deemed necessary for this project. Instead, data manipulation was efficiently handled within the project’s code files. Major processing steps are contained within .py files, which can be run through Docker, while .ipynb files are used for exploratory analysis and documentation purposes.
