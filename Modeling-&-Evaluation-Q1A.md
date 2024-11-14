@@ -1,3 +1,48 @@
+In order to figure out the top few features affecting satisfaction levels, we first created a model to which we classify the users based on their satisfaction levels and then based on feature importance, we pick out the top few features which will also then be used to create the metrics for question 1B.
+
+## Modeling techniques considered
+To predict user satisfaction, we explored several different modeling methods. First, we considered a Decision Tree Classifier because it’s easy to understand and can clearly show which factors, like punctuality or bus coverage, have the most impact on satisfaction. We also thought about using Random Forests, which build multiple decision trees to improve accuracy by capturing more patterns in the data. Additionally, we looked at Logistic Regression as a simpler model to use as a comparison, and Support Vector Machines (SVM), which are good at handling more complex patterns if we needed more flexibility. Each model had its strengths, so we carefully compared them.
+
+## Model Selection Criteria
+We chose our final model based on a few key needs. First, we wanted the model to be easy to interpret so we could clearly understand which factors were most important for satisfaction, making the results actionable for improvements. We also focused on models that performed well in terms of accuracy and precision, meaning they made reliable predictions. Since our data was imbalanced (with more satisfied users than dissatisfied), we preferred models that could handle this imbalance and still identify dissatisfied users. Lastly, we wanted a model that was computationally efficient—in other words, it should not take too long to run, making it easier to work with.
+
+## Detailed Description of the Chosen Model(s)
+After considering all the options, we decided to use a Decision Tree Classifier as our main model. Decision trees are easy to interpret, which aligns well with our goal of identifying what factors most affect satisfaction. To address the imbalance in our data, we used a setting called class_weight='balanced', which helps the model pay more attention to the less common dissatisfied cases. To avoid making the model too complex, we limited its depth to 5 levels, which helps it generalize well to new data and avoids overfitting, where the model would be too tailored to our current data.
+
+## Model Performance Metrics and Interpretation
+We used several metrics to measure how well our model worked. Accuracy gave us an overall view of how many predictions were correct, but since the data was imbalanced, we also looked at precision and recall. Precision helped ensure that when the model predicted a user was dissatisfied, it was correct most of the time. Recall was also important, as it showed whether the model was successfully finding most of the dissatisfied users in the data.
+
+Lastly, we analyzed feature importance values, which showed us which factors were most important for predicting satisfaction. The results revealed that prioritizing bus route coverage had the largest impact on user satisfaction, followed by punctuality and safety. This insight could guide efforts to improve the campus bus system by focusing on these top areas that users care about most.
+
+
+
+
+
+
+
+○ Model selection criteria
+○ Detailed description of the chosen model(s)
+○ Model performance metrics and interpretation
+
+6. Evaluation
+○ Evaluation of model performance against business objectives
+○ Limitations of the current approach
+○ Suggestions for model improvements
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## What are the key factors influencing user satisfaction with the public transport system? 
 
 User satisfaction with the public transport system can be influenced by several factors, each affecting how users perceive and experience their journeys. In the survey that the group has created and sent out, users were asked to rate their satisfaction with various factors, in particular the frequency of buses, punctuality, cleanliness, safety, route coverage, and crowdedness. 
