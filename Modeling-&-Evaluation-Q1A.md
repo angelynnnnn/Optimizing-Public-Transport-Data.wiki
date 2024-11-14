@@ -1,5 +1,7 @@
 In order to figure out the top few features affecting satisfaction levels, we first created a model to which we classify the users based on their satisfaction levels and then based on feature importance, we pick out the top few features which will also then be used to create the metrics for question 1B.
 
+#Modeling
+
 ## Modeling techniques considered
 To predict user satisfaction, we explored several different modeling methods. First, we considered a Decision Tree Classifier because it’s easy to understand and can clearly show which factors, like punctuality or bus coverage, have the most impact on satisfaction. We also thought about using Random Forests, which build multiple decision trees to improve accuracy by capturing more patterns in the data. Additionally, we looked at Logistic Regression as a simpler model to use as a comparison, and Support Vector Machines (SVM), which are good at handling more complex patterns if we needed more flexibility. Each model had its strengths, so we carefully compared them.
 
