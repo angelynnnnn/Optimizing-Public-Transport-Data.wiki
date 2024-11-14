@@ -31,7 +31,11 @@ For safety and crowdedness:
 As our data collected was small and did not have equal number of responses from different demographics, the synthetic data generated from it may also not be representative of the population in NUS. With more accurate data, there may be other features where users could be better segmented and have more distinct and varied needs and pain points.
 
 ### (A) User Segmentation
-After applying t-SNE to the data, we found that when segmenting the data based on the feature 'primary_purpose', which indicated the users' primary purpose of travel, the clusters looked most distinct. Hence, users can be segmented into 5 groups, which are:
+After applying t-SNE to the data, we found that when segmenting the data based on the feature 'primary_purpose', which indicated the users' primary purpose of travel, the clusters looked most distinct. 
+
+<img width="855" alt="Screenshot 2024-11-15 at 12 02 40 AM" src="https://github.com/user-attachments/assets/32bf748c-0f6e-4cf7-b898-37acfefe40fe">
+
+Hence, users can be segmented into 5 groups, which are:
 1) Travelling to attend class
 2) Travelling to attend work
 3) Travelling to food establishments
@@ -39,7 +43,22 @@ After applying t-SNE to the data, we found that when segmenting the data based o
 5) Travelling to access campus facilities like the library or gym
 
 ### (B) Needs and pain points
-We used box plots to compare the rankings of 
+We used box plots to compare the rankings of different features to figure out what each user segment's needs and pain points are. We focused more on features that were ranked lower by groups as it indicated that they felt that the feature could be improved, implying that it is a need or pain point for that group.
+
+<img width="693" alt="Screenshot 2024-11-15 at 12 11 57 AM" src="https://github.com/user-attachments/assets/ddc69725-4af9-4c4a-a479-b01e949d8605">
+<img width="694" alt="Screenshot 2024-11-15 at 12 13 06 AM" src="https://github.com/user-attachments/assets/7d723700-9912-4cd2-9895-10796bb79351">
+<img width="679" alt="Screenshot 2024-11-15 at 12 13 39 AM" src="https://github.com/user-attachments/assets/d49ad13e-bfb9-45ac-843b-cb0c432b89c2">
+<img width="678" alt="Screenshot 2024-11-15 at 12 14 02 AM" src="https://github.com/user-attachments/assets/37923e03-3622-4a68-9eb4-4173515d7cdb">
+
+Travelling to class: Influenced by cost. This is likely because they are students, and would want to save costs by using the free internal shuttle bus over owning a car or paying for car-hailing services.
+
+Work: No unique needs or pain points.
+
+Extracurriculars: They prioritise route coverage and punctuality. This may be because extracurriculars are held at various places in the campus, and venues are only booked for a fixed time, so to maximise their time spent at these venues, a bus that can access various places and arrives on time is important. They do not think the bus service accommodates special events well. During special events, roads might be more crowded and thus buses might not be as punctual.
+
+Campus facilities: They prioritise route coverage, which is most likely because campus facilities like the gym and library are in different parts of the campus. They also use the ISB service as there is a lack of options of other forms of transportation, which may be because campus facilities around campus can also be deep in different buildings and is most easily accessible by the ISB service, as the ISB services have stops right outside campus facilities.
+
+Food facilities: They prioritise route coverage. This may be because people usually do not eat the same food everyday, so they want to travel to different food establishments to eat different food. They also use the ISB service as there is a lack of options of other transportation. Perhaps for most of the food establishments on campus, they are most easily accessible by the ISB service as other public bus services do not travel there or there is no space for parking.
 
 ## Question 3
 
