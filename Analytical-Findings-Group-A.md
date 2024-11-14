@@ -67,6 +67,25 @@ Travelling to work: This group appears to have no distinct needs or pain points.
 
 ## Question 3
 
+In this section, we will be analysing the visualisations produced from our data in order to draw some basic yet essential conclusions that will aid in our optimisation approach.
+
+Firstly, observe the differences in how much each bus service is being used:
+
+![image](https://github.com/user-attachments/assets/b590bb20-62d7-4b6a-ae54-e64784af930d)
+
+From here, we determined that there were only 2 entries in which the service "E" was being used, which when compared to the size of our data set with 60,000 data points, is numerically insignificant. Hence, these 2 entries were omitted in further visualisations and analyses for the following 2 reasons:
+* 2 entries are too insufficient to draw conclusions on regarding common travel patterns, frequently-taken routes, population at bus stops etc.
+* Removal of this category enables easier and clearer visualisation
+We can also observe that the D2 service is used much more than the other services. Such an occurrence is normal, as D2 services both the UTown and KR MRT bus stops, the 2 major entry points into NUS and to the rest of the campus, whereas other bus services only cater to either 1 of the 2 major entry points.
+
+In addition, there is an apparent anomaly from this chart; that is, the number of trips recorded for A1 is significantly higher than that for A2, which is inconsistent with the fact that A1 and A2 are essentially services that cater the exact same route, just opposite of each other. As mentioned briefly at the end of the [Question 3](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q3A) page, this could be a result of our imbalanced data. Just based on this chart alone, we cannot make any conclusions as to why this is the case.
+
+Next, we look at the difference in bus usage across each day of the week:
+
+![image](https://github.com/user-attachments/assets/dfb13745-6a81-48df-b3cd-4e2b8271fe59)
+
+Surprisingly, the ISB services are used much more on Fridays than any other day. One possible reason could be that Friday is the end of the school/work week, and students and faculty members are more available to travel around campus (hence utilising the ISB) for personal reasons.
+
 ## Optional Question 1
 
 Due to the limited dataset size, the findings derived from Latent Dirichlet Allocation (LDA) and K-means Clustering should be viewed as preliminary observations rather than definitive insights. With more data, we would expect these models to produce more reliable and robust themes.
