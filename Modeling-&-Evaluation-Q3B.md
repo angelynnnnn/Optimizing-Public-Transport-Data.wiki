@@ -13,11 +13,11 @@ Ultimately, a **Rule-Based Heuristic model** was chosen for its simplicity and e
 ## Model Selection Criteria
 In selecting the model, the following criteria were prioritized:
 
-Demand Handling: The model should account for fluctuating demand at different times and bus stops, ensuring that buses are allocated based on demand patterns.
+* Demand Handling: The model should account for fluctuating demand at different times and bus stops, ensuring that buses are allocated based on demand patterns.
 
-Simplicity and Interpretability: Since the model will be used to inform operational decisions, it was important to choose a model that is easy to implement and understand, without requiring complex data inputs or extensive computational resources.
+* Simplicity and Interpretability: Since the model will be used to inform operational decisions, it was important to choose a model that is easy to implement and understand, without requiring complex data inputs or extensive computational resources.
 
-Compatibility: The model should be compatible with preceding code and infrastructure.
+* Compatibility: The model should be compatible with preceding code and infrastructure.
 
 ## Detailed Description of the Chosen Model
 The chosen model is a Rule-Based Heuristic, structured as follows:
