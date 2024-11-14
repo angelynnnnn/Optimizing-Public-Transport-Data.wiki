@@ -26,11 +26,11 @@ In the collaborative phase, all team members actively contributed to the formula
 
 [Lee Jing Hui Megan](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q1C) - Demand Forecasting, Data Cleaning
 
-[Guo Hongyi](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q2B) - Optimization model, simulation
+[Guo Hongyi](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q2B) - Optimization model, Simulation
 
 [Chan Mu Jie](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q1C) - Optimized capacity allocation, Simulation
 
-[Angelyn Lee En Qi](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q1B) -
+[Angelyn Lee En Qi](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q1B) - Demand Forecasting
 
 
 # Quick Links to Key Section
