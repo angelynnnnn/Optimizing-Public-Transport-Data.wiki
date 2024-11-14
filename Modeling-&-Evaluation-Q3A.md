@@ -32,13 +32,32 @@ It can be helpful to know the differences in travel durations depending on the b
 
 ## Bus Stop Population
 
+Initially, raw heatmaps indicating boarding and alighting locations, or equivalently start and end points, were considered to highlight frequently-taken routes. However, due to the overlap of portions of bus routes across bus services, as well as the large number of bus stops in NUS that would cause the heatmaps to be incredibly large, dense and hence hardly readable, this manner of heatmap visualisation was ruled out. 
+
+Instead, a heatmap of bus stop location against time was used to indicate the population density at each bus stop within specific time intervals, in combination with bar charts for each bus service indicating the popularity of bus stops for starting/ending trips. Below is an example with the A1 bus service:
+
+![image](https://github.com/user-attachments/assets/f9188f9e-8384-4d0f-b2ea-dad371a04b3d)
+
+![image](https://github.com/user-attachments/assets/24795ded-d2d3-471e-be6d-23fb340ff8ff)
+
+
 ## Factoring in User Clusters
 
 From the earlier [section](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q2A), we have discovered that users can be clustered most distinctly based on their purpose of travel/bus usage. It is thereby helpful for us to reapply the prior visualisations, now additionally grouping by the primary purpose of bus usage, to observe potential difference across different clusters of users in terms of their average travel patterns.
 
 ![image](https://github.com/user-attachments/assets/a0ad9b49-c87a-4bc7-9d75-b3b751e81be6)
 
-Unsurprisingly, bus usage is dominated by users commuting to classes because the vast majority of users is expected to be the student body, not to mention that NUS, as an institution of education, should have classes as its primary activity on campus grounds.
+![image](https://github.com/user-attachments/assets/2cc1aa40-f6a9-402d-98f6-062935ad5c54)
+
+![image](https://github.com/user-attachments/assets/8847fd0b-5bec-48a3-a1b7-30d08c5f165e)
+
+![image](https://github.com/user-attachments/assets/f1d84f53-b48a-4263-971c-ec63f2bb00f2)
+
+![image](https://github.com/user-attachments/assets/5ea584ee-1615-499b-9763-37f62e5921b8)
+
+![image](https://github.com/user-attachments/assets/79bb8c2e-a582-4e67-a3c2-b59777aa10ee)
+
+Unsurprisingly, bus usage is dominated by users commuting to classes because the vast majority of users is expected to be the student body, not to mention that NUS, as an institution of education, should have classes as its primary activity on campus grounds. In addition, aside from users commuting to class, we start to see some variance in terms of where users are starting and ending their trips, as well as the time of such occurrences.
 
 Next, not only do we want to observe possible variance across user clusters in terms of unique peak hours, we want to pinpoint the peak periods more accurately by splitting up the current time intervals of 1 hour into smaller, more numerous time intervals of 10 minutes.
 
@@ -48,9 +67,9 @@ Overall, these visualisations serve as a tangible, more easily digestible repres
 
 # Suggestions for Improvements in Analysis
 
-There are 2 main areas of improvement. Firstly, (time: smaller interval size, more intervals)
+There are 2 main areas of improvement. Firstly, while having the graphs over time display over relatively large time intervals can be useful in identifying general hours or periods of high activity, it might be more helpful to also accompany that with graphs over time that are continuous i.e not using time intervals or having infinitesimally small intervals, in order to capture specific bus timings and schedules more accurately. 
 
-Secondly, (choice of plain heatmap -> better would be to use packages such as folium)
+Secondly, rather that simply using plain heatmaps to show geospatial relationships, packages such as folium could have been considered. The usage of maps identical to the bus routes for the ISB Service will certainly help us contextualise and visualise the problem more clearly. For instance, relationships and conclusions with regards to facilities visible on the map can be drawn more easily. Furthermore, bus routes and bus crowdedness can be mapped out more easily, and problematic locations/zones with respect to specific bus services can be pinpointed as well.
 
 # Additional Comments
 
