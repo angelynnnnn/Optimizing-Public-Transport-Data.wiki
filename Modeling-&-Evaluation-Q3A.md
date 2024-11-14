@@ -1,6 +1,6 @@
 ## What is the significance of understanding common travel patterns exhibited by users of the NUS ISB Service?
 
-When we consider the optimisation of transport services such as the NUS ISB Service, it is only natural that we look at the efficiency of such services in performing their main function, that is, to bring users from their current location to their desired destination. In order to identify possible/ideal areas of focus and/or improvement, understanding users' travel patterns is crucial to deriving the demands of consumers with respect to the service's ability to carry out its main purpose. 
+When we consider the optimisation of transport services such as the NUS ISB Service, it is only natural that we look at the efficiency of such services in performing their main function, that is, to bring users from their current location to their desired destination. Prior to any attempts at optimisation, we must first analyse the present situation to identify possible/ideal areas of focus and/or improvement. In order to do so, it is essential for us to have an understanding of users' travel patterns (based on the ISB Service) as this is crucial to deriving the demands of consumers with respect to the service's ability to carry out its main purpose. 
 
 In the case of the NUS ISB Service, some key areas that are worth analysing include:
 * The distribution of bus usage across all provided services
