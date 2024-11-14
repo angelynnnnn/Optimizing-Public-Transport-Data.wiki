@@ -130,9 +130,10 @@ From these bar charts, we can identify the following frequently-used bus stops:
 * Faculty-serving locations: IT/CLB, LT27 and COM3
 * Penultimate stops (i.e stops before terminal): Ventus and CLB
 * Stops near facilities: CLB
-Of the greatest significance, the CLB bus stop serves multiple purposes 
 
-Lastly, we incorporate the derived user clusters to see if they make a difference in travel patterns. Simultaneously, we try to look for more detailed time-related travel patterns by splitting the intervals into even shorter time frames. As shown below, based 
+Of the greatest significance, the CLB bus stop serves multiple purposes at once, and should be highly considered when making any sort of change to pre-existing bus routes and schedules or creating new ones.
+
+Lastly, we incorporate the derived user clusters to see if they make a difference in travel patterns. Simultaneously, we try to look for more detailed time-related travel patterns by splitting the intervals into even shorter time frames. As shown below, based on our data, due to the skew and dominance of users commuting to classes, it is difficult to make any meaningful conclusion with regards to user segmentation. However, more useful is the observation that within each 1 hour interval, bus usage spikes around the 40 minute mark, which could serve as an indicator to structure the timing of bus deployment.
 
 ![image](https://github.com/user-attachments/assets/a0ad9b49-c87a-4bc7-9d75-b3b751e81be6)
 
