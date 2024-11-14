@@ -34,6 +34,16 @@ It can be helpful to know the differences in travel durations depending on the b
 
 ## Factoring in User Clusters
 
+From the earlier [section](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q2A), we have discovered that users can be clustered most distinctly based on their purpose of travel/bus usage. It is thereby helpful for us to reapply the prior visualisations, now additionally grouping by the primary purpose of bus usage, to observe potential difference across different clusters of users in terms of their average travel patterns.
+
+![image](https://github.com/user-attachments/assets/a0ad9b49-c87a-4bc7-9d75-b3b751e81be6)
+
+Unsurprisingly, bus usage is dominated by users commuting to classes because the vast majority of users is expected to be the student body, not to mention that NUS, as an institution of education, should have classes as its primary activity on campus grounds.
+
+Next, not only do we want to observe possible variance across user clusters in terms of unique peak hours, we want to pinpoint the peak periods more accurately by splitting up the current time intervals of 1 hour into smaller, more numerous time intervals of 10 minutes.
+
+![image](https://github.com/user-attachments/assets/7f9787ad-7b66-4e1d-9d08-0eaea06ea6a5)
+
 Overall, these visualisations serve as a tangible, more easily digestible representation of trends and travel patterns within our data. The key findings and further analysis can be found in the later [Analytical Findings](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Analytical-Findings-Group-A) page.
 
 # Suggestions for Improvements in Analysis
