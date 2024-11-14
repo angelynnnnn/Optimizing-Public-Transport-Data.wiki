@@ -1,7 +1,9 @@
 # Question 1: 
 
 ### (b) Key factors influencing demand fluctuations
-By plotting the correlation matrix of consumer based features and the counts, we can see that there is the highest correlation
+
+By plotting the correlation matrix of consumer based features and the counts, we can see that there is the highest correlation for `bus_stop_board` which is the bus stop which people board from followed by `time_start` in which people started their journey.
+
 ![image](https://github.com/user-attachments/assets/18bc8e3a-09bf-4c54-bb2f-a03b41986666)
 
 
