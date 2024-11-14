@@ -12,8 +12,13 @@ These correlations highlight that location and time are the primary factors infl
 
 ![image](https://github.com/user-attachments/assets/18bc8e3a-09bf-4c54-bb2f-a03b41986666)
 
-We delved further by looking at the correlation for time_based factors such as whether or not its weekends, the hour and minute of the start of their journey as well as whether the journey was carried out during peak timings.
-From the matrix we can tell that is_weekends which indicated whether the trip happens on weekdays or weekends has the highest correlation value of
+In addition to consumer-based features, we examined the correlation matrix for time-based factors to better understand their impact on demand:
+
+`minute`: The strongest correlation was found with the minute at which the journey begins, with a correlation of 0.51. This suggests that specific intervals within each hour significantly affect demand, possibly due to scheduled start times for classes that lead to consistent surges at specific minutes.
+
+`is_weekends`: The feature indicating whether the trip occurs on a weekday or weekend (is_weekends) showed a correlation of 0.43. This indicates a substantial difference in demand patterns between weekdays and weekends, likely due to varying campus activity levels, with weekends typically seeing reduced usage.
+
+These time-based factors—particularly the minute mark within the hour and the weekday/weekend distinction—have a notable impact on demand, highlighting the importance of scheduling and routine timing in influencing ridership. By incorporating these time-based elements, the model can capture and predict fluctuations more accurately, aligning with campus rhythms and peak times.
 
 
 ![image](https://github.com/user-attachments/assets/504a2e23-6549-4048-a701-b4ca26e14477)
