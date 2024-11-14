@@ -14,33 +14,17 @@ To effectively track user satisfaction over time, we focused on metrics related 
 
 For the feature with the highest importance, which is bus route coverage, examples of metrics to track user satisfaction includes:
 
-* Percentage of Coverage for Key Campus Locations: Measure the extent to which high-traffic campus areas (e.g., lecture halls, dormitories, libraries, dining facilities) are covered by the bus routes. The aim would be to achieve nearly 100% accessibility to key areas to ensure convenience for students and faculty.
-
-* Average Walking Distance to Nearest Bus Stop: Calculate the average walking distance between major campus facilities and the nearest bus stop. Reducing this distance increases accessibility and minimizes delays for students on tight schedules.
-
-* Frequency and Accessibility of Direct Routes between Key Locations: Track the availability of direct routes between popular points (e.g., dormitories to lecture halls or libraries). Increasing direct routes or shuttles during high-demand times (e.g., morning and afternoon peak hours) improves satisfaction by reducing travel time and bus transfers.
+* Percentage of Coverage for Key Campus Locations: measures the extent to which high-traffic campus areas are served by bus routes, ensuring that essential locations are easily accessible for students and faculty. To calculate this, we first identify key areas such as lecture halls, dormitories, libraries, dining facilities, and administrative buildings—places with high foot traffic or importance to campus life. We then map existing bus routes to these locations, ensuring that bus stops are within a reasonable walking distance (typically 5-10 minutes) of these areas. For each location, we determine whether it is served by a bus stop, and if so, it is considered covered. The coverage percentage is calculated by dividing the number of covered locations by the total number of key locations and multiplying by 100. The goal is to achieve nearly 100% coverage, ensuring that students and faculty can access key areas conveniently. Regular monitoring and adjustment of this coverage, based on feedback and changes in campus infrastructure, help to maintain high levels of satisfaction and ensure that the bus system meets the needs of its users.
 
 
 For the punctuality of campus bus services:
 
-* On-Time Arrival and Departure Percentage: Monitor the punctuality of campus buses by calculating the percentage of routes that start and end on time. Given that students and staff may have back-to-back commitments and exams all at the same location, bus punctuality is crucial for maintaining satisfaction.
-
-* Average Delay Time for Routes: This metric assesses how late buses are if they do run behind schedule. Aiming for minimal delays, especially during peak class transition periods, helps ensure users are not late for classes, meetings or exams.
-
-* User-Reported Punctuality Satisfaction: Periodically collect user feedback on perceived punctuality, especially during transition periods between classes. This direct feedback can uncover specific time slots or routes that may need more frequent buses or shorter wait times.
+* On-Time Arrival and Departure Percentage: Track the percentage of bus routes that arrive and depart at their scheduled times, with a defined threshold for "on-time" (e.g., within 5 minutes of the scheduled time). This can be broken down by specific time slots (e.g., morning, afternoon, and evening), days of the week, and even specific routes. Monitoring this helps identify which routes are consistently late and during which times, enabling targeted improvements. For instance, aiming for at least 95% of buses to be on time during peak hours (e.g., 8:00 AM to 10:00 AM) ensures that students and staff can rely on the service to make it to their commitments without delays.
 
 
 For safety and crowdedness:
 
-* Safety Incident Rate per Passenger Trip: Monitor and document any incidents (e.g., accidents, technical issues, or security-related events) or any problem they may face with regards to their safety (e.g., unsafe driving, injuries in the bus, harrasment). A low incident rate fosters a sense of security, critical in a setting where students and faculty expect a safe campus environment.
-
-* Peak and Off-Peak Ridership Comparison: Compare ridership levels at peak hours (e.g., early morning and post-class times) and off-peak hours. Identifying the busiest routes and times can help optimize bus deployment and frequency to prevent overcrowding during high-demand periods.
-
-
-
-
-
-
+* Public Bus vs. ISB Ridership Comparison: We can compare the ridership levels between public buses and the internal school buses (ISB), focusing on the safety aspect during peak travel times. This metric can track incidents or safety concerns (e.g., overcrowding, accidents, or security issues) reported by riders on each type of bus service. By comparing these two, you can assess whether certain bus types experience more safety-related issues due to higher ridership or congestion. For example, if ISB routes experience fewer safety incidents despite similar or higher ridership compared to public buses, this could suggest better safety measures (e.g., better driver training, safety protocols, or crowd control) on those routes. Monitoring this comparison over time can provide insights into which bus services might need additional safety interventions, such as increased staff, improved bus design, or additional security measures, to ensure rider safety across the board, which will thus help improve their satisfaction levels over time.
 
 ## Question 2
 
