@@ -8,7 +8,7 @@ https://api.mapbox.com
 ### Authentication
 Include your `access_token` as a query parameter (access_token={MAPBOX_API}) for all requests.
 ### Optimization API Endpoint
-* Endpoint: /optimized-trips/v1/mapbox/driving/{coordinates}
+* Endpoint: `/optimized-trips/v1/mapbox/driving/{coordinates}`
 * Method: GET
 * Description: Optimizes bus routes by arranging stops in an efficient order.
 * Parameters:
@@ -36,7 +36,7 @@ url = f"https://api.mapbox.com/optimized-trips/v1/mapbox/driving/103.77441438310
 response = requests.get(url)
 ```
 ### Directions API Endpoint
-* Endpoint: /directions/v5/mapbox/driving/{origin};{destination}
+* Endpoint: `/directions/v5/mapbox/driving/{origin};{destination}`
 * Method: GET
 * Description: Retrieve detailed directions between two bus stops.
 * Parameters:
