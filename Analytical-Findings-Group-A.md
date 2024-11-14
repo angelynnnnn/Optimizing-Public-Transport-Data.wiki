@@ -1,12 +1,16 @@
 ## Question 1
 
+Since our dataset was small, it showed response bias, with more responses from satisfied and neutral users than from dissatisfied users. This imbalance affected the synthetic data generation, which leaned toward satisfied responses as well. As a result, certain issues may seem more important than they actually are across all users, possibly making any improvements based on this data less accurate.
+
+To improve this, we could have collected a more balanced sample by reaching out to a wider range of users, especially those with different levels of satisfaction. For example, we could focus on getting more feedback from users on busy routes, at peak times, or from groups that are less represented, like faculty or off-peak riders. This would help create a dataset that better reflects the experiences of all users, leading to more reliable and useful insights.
+
 ### (a) Factors that affect satisfaction levels.
 
 The Decision Tree Classifier results showed that "prioritize_bus_route_coverage" has the highest importance score, indicating it plays the largest role in determining overall satisfaction according to the model. Other significant factors include "punctuality," "coverage," "safety," and "crowdedness," with lower importance scores suggesting a relatively smaller but still relevant impact on predictions.
 
 ### (b) Propose metrics for tracking user satisfaction over time.
 
-To effectively track user satisfaction over time, we focused on metrics related to the most influential features from my analysis which includes bus route coverage, punctuality, general coverage, safety, and crowdedness. Each metric is designed to capture specific aspects of user experience that directly impact satisfaction. 
+To effectively track user satisfaction over time, we focused on metrics related to the most influential features from our analysis which includes bus route coverage, punctuality, general coverage, safety, and crowdedness. Each metric is designed to capture specific aspects of user experience that directly impact satisfaction. 
 
 For the feature with the highest importance, which is bus route coverage, examples of metrics to track user satisfaction includes:
 
