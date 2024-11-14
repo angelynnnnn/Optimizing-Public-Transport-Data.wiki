@@ -18,6 +18,10 @@ We used several metrics to measure how well our model worked. Accuracy gave us a
 
 Lastly, we analyzed feature importance values, which showed us which factors were most important for predicting satisfaction. The results revealed that prioritizing bus route coverage had the largest impact on user satisfaction, followed by punctuality and safety. This insight could guide efforts to improve the campus bus system by focusing on these top areas that users care about most.
 
+Our model achieved an accuracy of 0.89, indicating that 89% of predictions were correct. However, because the data was imbalanced, we also looked at precision and recall to gain a clearer understanding of performance across classes. For satisfied users (Class 0), the model showed high precision at 0.93 and recall at 0.98, meaning it accurately identifies satisfied users with minimal misclassification. For neutral users (Class 1), precision and recall were both around 0.84, suggesting moderate effectiveness in identifying this group. Dissatisfied users (Class 2) had precision and recall scores near 0.90, showing the model effectively captures dissatisfaction, which is essential for identifying improvement areas.
+
+Additionally, the macro and weighted averages, both around 0.89 for precision, recall, and F1-score, indicate a balanced performance across all classes, showing that the model manages class distribution reasonably well. Beyond these metrics, feature importance analysis revealed that factors like bus route coverage, punctuality, and safety were the most influential in predicting satisfaction. These insights suggest that prioritizing improvements in these areas could enhance user experience significantly, guiding targeted efforts to improve the campus bus system based on what users care about most.
+
 # Evaluation
 
 ## Evaluation of Model Performance Against Business Objectives
