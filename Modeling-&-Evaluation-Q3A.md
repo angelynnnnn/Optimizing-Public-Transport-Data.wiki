@@ -20,6 +20,9 @@ Here, the peculiarity of the number of trips using service "E" can be observed. 
 
 ![image](https://github.com/user-attachments/assets/63196ea6-dbde-4a38-876f-9f63d895acc5)
 
-![image](https://github.com/user-attachments/assets/babb7211-d77b-4773-9d84-7781c6ce0924)
-
 ![image](https://github.com/user-attachments/assets/813db032-8151-46b6-b352-080494043bb2)
+
+![image](https://github.com/user-attachments/assets/d8df5806-5b4d-4fe6-b5bd-104ea876429d)
+
+![image](https://github.com/user-attachments/assets/2d90cb72-9836-446a-b342-28172f108f6e)
+
