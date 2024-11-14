@@ -13,7 +13,7 @@
 
 To perform my task of segmenting users and finding their unique needs and pain points, I wanted to find out if the data could be clustered into specific groups. To do this, I needed to do dimension reduction as there were too many features. Hence, I considered both dimension reduction techniques, clustering techniques and models to show the unique needs and pain points of each user segment.
 
-# Modeling Techniques Considered
+## Modeling Techniques Considered
 
 Principal component analysis (PCA): A linear dimension reduction technique. The data is transformed onto a new coordinate system, where the directions (principal components) that capture the greatest variation in the data are clearly identifiable.
 
@@ -22,12 +22,13 @@ t-distributed stochastic neighbor embedding (t-SNE): A statistical technique for
 K-Means clustering: A technique derived from signal processing called vector quantization, which seeks to divide n observations into k clusters, where each observation is assigned to the cluster with the closest mean (centroid or cluster center), acting as the representative or prototype of that cluster.
 
 Box plot: a method for demonstrating visually the locality and groups of numerical data through their quartiles.
-    
+ 
+Bar graphs: A bar graph presents categorical data with rectangular bars with heights or lengths proportional to the values that they represent.    
 
-# Model Selection criteria
-We wanted to select models where the results could be interpreted easily. However, the data had a lot of features, making our data very high-dimensional, especially after doing one-hot encoding for nominal categories.
+## Model Selection criteria
+We wanted to select models where the results could be interpreted and visualised easily. However, the data had a lot of features, making our data very high-dimensional, especially after doing one-hot encoding for nominal categories.
 
-PCA and t-SNE both involved reducing high-dimensional data. PCA aims to capture as much variance.
+PCA and t-SNE both involved reducing high-dimensional data. PCA aims to find a new set of axes (principal components) such that the first few axes explain the maximum variance in the dataset.
 
 
 # Detailed Description of the chosen Models
