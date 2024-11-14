@@ -11,8 +11,6 @@ Our goal is to optimize bus capacity allocation for the NUS Internal Shuttle Bus
 Ultimately, a **Rule-Based Heuristic model** was chosen for its simplicity and effectiveness in managing demand across various bus stops while adhering to the constraints of limited resources.
 
 ## Model Selection Criteria
-In selecting the model, the following criteria were prioritized:
-
 * Demand Handling: The model should account for fluctuating demand at different times and bus stops, ensuring that buses are allocated based on demand patterns.
 
 * Simplicity and Interpretability: Since the model will be used to inform operational decisions, it was important to choose a model that is easy to implement and understand, without requiring complex data inputs or extensive computational resources.
