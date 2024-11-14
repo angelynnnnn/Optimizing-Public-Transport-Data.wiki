@@ -86,6 +86,30 @@ Next, we look at the difference in bus usage across each day of the week:
 
 Surprisingly, the ISB services are used much more on Fridays than any other day. One possible reason could be that Friday is the end of the school/work week, and students and faculty members are more available to travel around campus (hence utilising the ISB) for personal reasons.
 
+![image](https://github.com/user-attachments/assets/15c3fbd5-c537-47c0-9b59-b835f604eef4)
+
+![image](https://github.com/user-attachments/assets/985c120f-4386-4f4c-8279-e0d36ebfc073)
+
+![image](https://github.com/user-attachments/assets/01f94b3c-3db2-4351-ad3f-5effcdafff49)
+
+..
+
+![image](https://github.com/user-attachments/assets/27ac68fc-df28-4c71-ba54-043ba4c27322)
+
+![image](https://github.com/user-attachments/assets/5e55669f-9ca8-4d69-b214-1b1b492699b0)
+
+![image](https://github.com/user-attachments/assets/caad0bd4-0116-46bf-8ae9-fc6442756a23)
+
+![image](https://github.com/user-attachments/assets/5146043d-4aaf-446a-975e-7861ae088dea)
+
+![image](https://github.com/user-attachments/assets/ac9d030a-bc32-4956-9596-f1838df65265)
+
+![image](https://github.com/user-attachments/assets/e499544b-f732-4ecc-9176-fce7d651dd94)
+
+..
+
+![image](https://github.com/user-attachments/assets/9988fc37-d099-4cc0-bb10-3988336a8d9d)
+
 ## Optional Question 1
 
 Due to the limited dataset size, the findings derived from Latent Dirichlet Allocation (LDA) and K-means Clustering should be viewed as preliminary observations rather than definitive insights. With more data, we would expect these models to produce more reliable and robust themes.
