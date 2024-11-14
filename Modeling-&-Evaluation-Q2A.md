@@ -56,3 +56,6 @@ To improve the output of t-SNE, we can experiment with different parameters to f
 
 To improve the boxplots, we can complement them with violin plots, which shows the density and distribution of the data. Violin plots incorporate all the information from a boxplot while adding kernel density estimates, giving a clearer picture of data distribution, especially if it’s multimodal. We could also include notches on the boxplot to indicate confidence intervals around the median, and add markers or annotations for statistical tests like p-values to make the interpretation more meaningful.
 
+# Disclaimer
+Given that our original dataset was relatively small and may not have provided equal representation across different user demographics, identifying clear and unique needs or pain points within each user segment was challenging when using only the mean or median as indicators. These central tendencies did not capture the nuanced differences that could reflect what users from different segments considered as lacking or problematic. As a result, we used boxplots to examine the interquartile range, providing a more comprehensive view of the variability within each group. This allowed for a deeper analysis of the differences between user segments and helped highlight the specific needs and pain points that were not as evident from summary statistics alone.
+
