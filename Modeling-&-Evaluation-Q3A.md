@@ -34,7 +34,7 @@ It can be helpful to know the differences in travel durations depending on the b
 
 ## Factoring in User Clusters
 
-Overall, these visualisations serve as a tangible, more easily digestible representation of trends and travel patterns within our data. The key findings and further analysis can be found in the later Analytical Findings page.
+Overall, these visualisations serve as a tangible, more easily digestible representation of trends and travel patterns within our data. The key findings and further analysis can be found in the later [Analytical Findings](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Analytical-Findings-Group-A) page.
 
 # Suggestions for Improvements in Analysis
 
