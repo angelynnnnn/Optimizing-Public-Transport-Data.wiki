@@ -12,34 +12,53 @@ This is an example of our Survey Questions
 
 The dataset contains variables capturing essential information about user demographics, travel patterns, satisfaction, and feedback.
 
-User Demographics
+### User Demographics
 
 Role: User role at NUS (e.g., student, faculty, visitor).
+
 Shuttle Usage Frequency: How often the shuttle is used.
+
 Primary Purpose: Main purpose for shuttle use, like commuting to classes.
-Travel Patterns
+
+### Travel Patterns
 
 Days of Use: Typical days of shuttle use.
+
 Time Blocks: Times of day for shuttle use.
+
 Routes: Routes frequently used.
+
 Boarding and Alighting Points: Common stops.
+
 Travel Duration: Average self-reported commute time.
-Satisfaction Metrics
+
+### Satisfaction Metrics
 
 Frequency: Rating for bus frequency satisfaction.
+
 Punctuality: Satisfaction with bus punctuality.
+
 Cleanliness: Cleanliness satisfaction.
+
 Safety: Safety satisfaction.
+
 Route Coverage: Satisfaction with route coverage.
+
 Crowdedness: Crowdedness perception (1-5).
-Pain Points and Preferences
+
+### Pain Points and Preferences
 
 Top Frustrations: Ranked challenges like overcrowding.
+
 Boarding Difficulty: Frequency of being unable to board.
+
 Desired Improvements: Ranked preferences for service improvements.
+
 Special Event Accommodation: Service adequacy during events.
+
 Seasonal Variations: Noted changes in service quality.
-Open-Ended Feedback
+
+### Open-Ended Feedback
 
 Suggested Changes: User suggestions on service improvements, analyzed for sentiment.
 
