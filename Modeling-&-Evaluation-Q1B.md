@@ -61,8 +61,6 @@ MAE: 3.170909090909091
 
 **Requirement for Predefined Input Variables:** LSTM models require a complete set of input variables for each prediction, meaning that all relevant factors must be provided before the model can generate demand forecasts. This necessitated a shift from consumer-based variables (e.g., survey responses about travel purpose or preferences) to more consistent, time-based variables (e.g., hour, minute, day of the week) to ensure compatibility. This change potentially limits the model’s ability to incorporate detailed consumer behavior factors, focusing instead on temporal patterns.
 
-**Lack of Compatibility with Feature Importance Methods:** Due to compatibility issues of LSTM and feature importance functions, we utilised another model to identify key factors influencing demand fluctuations.
-
 Additionally, the current approach to forecasting demand for the NUS ISB bus service faces several limitations due to the characteristics of the dataset:
 
 **Low Demand Values:** Most demand values in the dataset are either 0 or 1, which means that even minor deviations in predictions can have a relatively large impact on error metrics such as Mean Absolute Error (MAE) and Mean Absolute Percentage Error (MAPE). For example, predicting a value of 2 instead of 1 results in an absolute error of 1, which is significant relative to the small demand values.
