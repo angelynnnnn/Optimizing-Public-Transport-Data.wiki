@@ -67,6 +67,17 @@ Travelling to work: This group appears to have no distinct needs or pain points.
 
 ## Question 3
 
+### Key Findings
+
+Here are the key findings from our data:
+* D2 is being used much more than other routes, while E is being used much less
+* Throughout an average week, bus usage surges on Fridays
+* The ISB service's peak hour is from 11 a.m to 12 p.m, though the usage of it remains high in general from 9 a.m to 6 p.m
+* The most populated bus stops are KR MRT/Opp KR MRT, UTown, CLB and IT, with COM3 and LT27 trailing behind
+* Within the hour, bus usage has a strong tendency to spike at around the 40 minute mark eg. between 10 a.m and 11 a.m, many more people use the ISB around 10:40 a.m
+
+### Detailed Explanation
+
 In this section, we will be analysing the visualisations produced from our data in order to draw some basic yet essential conclusions that will aid in our optimisation approach.
 
 Firstly, observe the differences in how much each bus service is being used:
@@ -86,13 +97,21 @@ Next, we look at the difference in bus usage across each day of the week:
 
 Surprisingly, the ISB services are used much more on Fridays than any other day. One possible reason could be that Friday is the end of the school/work week, and students and faculty members are more available to travel around campus (hence utilising the ISB) for personal reasons.
 
+Now, we look at the timeline of trips across the average day/week:
+
 ![image](https://github.com/user-attachments/assets/15c3fbd5-c537-47c0-9b59-b835f604eef4)
 
 ![image](https://github.com/user-attachments/assets/985c120f-4386-4f4c-8279-e0d36ebfc073)
 
+Note that when reading these graphs, each data point refers to the time period starting from that data point ending at the next. For example, the data point at 0700H encapsulates all trips from 0700H - 0800H. On average, the peak hour appears to be the time period 1100H - 1200H. If we split the graph by each individual day, there still is not much significant difference. On Fridays, bus usage dips from 1200H - 1400H, before rising again and forming a secondary peak period from 1600H - 1900H, though in the grand scheme of things, this can be classified as generally high usage. Additionally, it can be observed that each bus service follows the same general trend, even though they use different stops/routes.
+
+Next, we look at the distribution of trip duration across bus services:
+
 ![image](https://github.com/user-attachments/assets/01f94b3c-3db2-4351-ad3f-5effcdafff49)
 
-..
+Again, we notice that the distribution of trip duration is generally the same across all bus services. More interestingly, for the BTC service, even though they serve both the main NUS campus at Kent Ridge and the law faculty at Bukit Timah, the trip duration is not as long as one would expect. This suggests that users might be using it to commute intra-campus more than for inter-campus travel.
+
+It is important to identify highly populated bus stops, so that we can consider the idea of altering routes, increasing frequency at certain locations etc. Here are the visualisations that attempt to showcase the popularity of each bus stop, with respect to each bus service:
 
 ![image](https://github.com/user-attachments/assets/27ac68fc-df28-4c71-ba54-043ba4c27322)
 
@@ -106,9 +125,20 @@ Surprisingly, the ISB services are used much more on Fridays than any other day.
 
 ![image](https://github.com/user-attachments/assets/e499544b-f732-4ecc-9176-fce7d651dd94)
 
-..
+From these bar charts, we can identify the following frequently-used bus stops:
+* Entry points into NUS: UTown and KR MRT/Opp KR MRT
+* Faculty-serving locations: IT/CLB, LT27 and COM3
+* Penultimate stops (i.e stops before terminal): Ventus and CLB
+* Stops near facilities: CLB
+Of the greatest significance, the CLB bus stop serves multiple purposes 
+
+Lastly, we incorporate the derived user clusters to see if they make a difference in travel patterns. Simultaneously, we try to look for more detailed time-related travel patterns by splitting the intervals into even shorter time frames. As shown below, based 
+
+![image](https://github.com/user-attachments/assets/a0ad9b49-c87a-4bc7-9d75-b3b751e81be6)
 
 ![image](https://github.com/user-attachments/assets/9988fc37-d099-4cc0-bb10-3988336a8d9d)
+
+For the significance of the visualisations and analyses, you can head over to the [Recommendations](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Recommendations) page.
 
 ## Optional Question 1
 
