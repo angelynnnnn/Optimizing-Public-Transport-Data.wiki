@@ -139,8 +139,6 @@ Lastly, we incorporate the derived user clusters to see if they make a differenc
 
 ![image](https://github.com/user-attachments/assets/9988fc37-d099-4cc0-bb10-3988336a8d9d)
 
-For the significance of the visualisations and analyses, you can head over to the [Recommendations](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Recommendations) page.
-
 ## Optional Question 1
 
 Due to the limited dataset size, the findings derived from Latent Dirichlet Allocation (LDA) and K-means Clustering should be viewed as preliminary observations rather than definitive insights. With more data, we would expect these models to produce more reliable and robust themes.
