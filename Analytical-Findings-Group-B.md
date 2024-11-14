@@ -2,9 +2,17 @@
 
 ### (b) Key factors influencing demand fluctuations
 
-By plotting the correlation matrix of consumer based features and the counts, we can see that there is the highest correlation for `bus_stop_board` which is the bus stop which people board from followed by `time_start` in which people started their journey.
+To identify key factors that influence demand fluctuations for the NUS ISB bus service, we analyzed the correlation matrix between various consumer-based features and the count of passengers.
+
+`bus_stop_board`: The strongest correlation observed was with the feature bus_stop_board (correlation of 0.25). This indicates that the specific bus stop where passengers board plays a significant role in demand variations. Certain stops likely experience higher demand due to their location, proximity to popular facilities, or high-density areas.
+
+`time_start`: The feature time_start, which indicates the time passengers begin their journey, also showed a correlation with demand, at 0.14. This suggests that demand fluctuates based on the time of day, with certain times likely seeing increased usage due to peak hours, class schedules, or other time-based factors.
+
+These correlations highlight that location and time are the primary factors influencing demand fluctuations. Although these correlation values are relatively low, they are still useful for identifying patterns in demand. 
 
 ![image](https://github.com/user-attachments/assets/18bc8e3a-09bf-4c54-bb2f-a03b41986666)
+
+We delved further by looking at the correlation for time_based factors such as whether or not its peak, the hour and minute of the start of their journey as well as the day of the week the journey was carried out.
 
 
 ![image](https://github.com/user-attachments/assets/504a2e23-6549-4048-a701-b4ca26e14477)
