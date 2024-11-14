@@ -1,3 +1,43 @@
+## Question 1
+
+### (a) Factors that affect satisfaction levels.
+
+The Decision Tree Classifier results showed that "prioritize_bus_route_coverage" has the highest importance score, indicating it plays the largest role in determining overall satisfaction according to the model. Other significant factors include "punctuality," "coverage," "safety," and "crowdedness," with lower importance scores suggesting a relatively smaller but still relevant impact on predictions. This analysis helps identify the key drivers of satisfaction within your data.
+
+### (b) Propose metrics for tracking user satisfaction over time.
+
+To effectively track user satisfaction over time, we focused on metrics related to the most influential features from my analysis which includes bus route coverage, punctuality, general coverage, safety, and crowdedness. Each metric is designed to capture specific aspects of user experience that directly impact satisfaction. 
+
+For the feature with the highest importance, which is bus route coverage, examples of metrics to track user satisfaction includes:
+
+* Percentage of Coverage for Key Campus Locations: Measure the extent to which high-traffic campus areas (e.g., lecture halls, dormitories, libraries, dining facilities) are covered by the bus routes. The aim would be to achieve nearly 100% accessibility to key areas to ensure convenience for students and faculty.
+
+* Average Walking Distance to Nearest Bus Stop: Calculate the average walking distance between major campus facilities and the nearest bus stop. Reducing this distance increases accessibility and minimizes delays for students on tight schedules.
+
+* Frequency and Accessibility of Direct Routes between Key Locations: Track the availability of direct routes between popular points (e.g., dormitories to lecture halls or libraries). Increasing direct routes or shuttles during high-demand times (e.g., morning and afternoon peak hours) improves satisfaction by reducing travel time and bus transfers.
+
+
+For the punctuality of campus bus services:
+
+* On-Time Arrival and Departure Percentage: Monitor the punctuality of campus buses by calculating the percentage of routes that start and end on time. Given that students and staff may have back-to-back commitments and exams all at the same location, bus punctuality is crucial for maintaining satisfaction.
+
+* Average Delay Time for Routes: This metric assesses how late buses are if they do run behind schedule. Aiming for minimal delays, especially during peak class transition periods, helps ensure users are not late for classes, meetings or exams.
+
+* User-Reported Punctuality Satisfaction: Periodically collect user feedback on perceived punctuality, especially during transition periods between classes. This direct feedback can uncover specific time slots or routes that may need more frequent buses or shorter wait times.
+
+
+For safety and crowdedness:
+
+* Safety Incident Rate per Passenger Trip: Monitor and document any incidents (e.g., accidents, technical issues, or security-related events) or any problem they may face with regards to their safety (e.g., unsafe driving, injuries in the bus, harrasment). A low incident rate fosters a sense of security, critical in a setting where students and faculty expect a safe campus environment.
+
+* Peak and Off-Peak Ridership Comparison: Compare ridership levels at peak hours (e.g., early morning and post-class times) and off-peak hours. Identifying the busiest routes and times can help optimize bus deployment and frequency to prevent overcrowding during high-demand periods.
+
+
+
+
+
+
+
 ## Question 2
 
 As our data collected was small and did not have equal number of responses from different demographics, the synthetic data generated from it may also not be representative of the population in NUS. With more accurate data, there may be other features where users could be better segmented and have more distinct and varied needs and pain points.
