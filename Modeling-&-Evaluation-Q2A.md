@@ -28,8 +28,9 @@ Bar graphs: A bar graph presents categorical data with rectangular bars with hei
 ## Model Selection criteria
 We wanted to select models where the results could be interpreted and visualised easily. However, the data had a lot of features, making our data very high-dimensional, especially after doing one-hot encoding for nominal categories.
 
-PCA and t-SNE both involved reducing high-dimensional data. PCA aims to find a new set of axes (principal components) such that the first few axes explain the maximum variance in the dataset.
+PCA and t-SNE both involve reducing high-dimensional data. PCA aims to find a new set of axes (principal components) such that the first few axes explain the maximum variance in the dataset. The variance that should be captured is recommended to be 70-80%. After performing PCA on the data, we found that we required at least 7 principal components to capture the recommended amount of variance. Since the principal components' axes are a combination of different features, clustering data based on PCA proved to be hard to interpret.
 
+t-SNE allowed us to visualise the data in a 2-dimensional space
 
 # Detailed Description of the chosen Models
 
