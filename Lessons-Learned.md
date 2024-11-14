@@ -56,7 +56,7 @@ Influence of Data Constraints on Model Selection: Limited and imperfect data had
 The analytical findings provided new insights into campus transportation needs. Though limited by data quality, we identified key issues such as crowdedness and long wait times during peak hours, which aligned with our initial assumptions about pain points. This experience reinforced the role of well-designed data collection in effectively addressing business objectives and understanding user behavior. A deeper analysis of [pain points](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Analytical-Findings-Group-A) and [optimisation](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Analytical-Findings-Group-B) can be found by clicking on the respective links.
 
 
-### Reflections on the team's approach and process
+# Reflections on the team's approach and process
 
 Our team deviated slightly from the Data Science Lifecycle. We did not go in depth into the business understanding aspect when we started on our project, which proved costly for the later steps. We focused on answering the business questions provided, which was technical in nature, instead of addressing the current issues stakeholders face and how our models can benefit them. As a result, our project's success was not measurable. This could have been mitigated by clearly defining the objectives and success criteria of the case study at the beginning of the project, so that we can focus on fulfilling these criteria in each step of the process. 
 
