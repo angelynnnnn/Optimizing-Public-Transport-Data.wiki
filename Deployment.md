@@ -1,8 +1,66 @@
 # API Documentation
 
+### Base URL
+All endpoints described in this section are relative to the following base URL:
+```
+https://api.mapbox.com
+```
+### Authentication
+Include your `access_token` as a query parameter (access_token={MAPBOX_API}) for all requests.
+### Optimization API Endpoint
+* Endpoint: /optimized-trips/v1/mapbox/driving/{coordinates}
+* Method: GET
+* Description: Optimizes bus routes by arranging stops in an efficient order.
+* Parameters:
+  * `coordinates` (string, required): Semi-colon-separated list of coordinates (longitude, latitude) representing bus stops. Minimum of 2 stops and maximum of 12 stops required.
+  * `roundtrip` (boolean, optional): Whether the route should return to the starting point (`true` or `false`).
+  * `source` (string, optional): Specifies the source point of the trip. Options are `first` (default) or `any`
+  * `destination` (string, optional): Specifies the destination point of the trip. Options are `last` (default) or any.
+  * `approaches` (string, optional): Defines the side of the road for each waypoint (e.g., `curb` or `unrestricted`).
+  * `steps` (boolean, optional): Specifies if step-by-step directions are included in the response (`true` or `false`).
+  * `access_token` (string, required): Your Mapbox access token.
+* Response Format:
+The response is in JSON format with the following main fields:
+  * `trips` (list): Contains optimized trip details.
+    * `geometry` (string): Encoded polyline of the optimized route.
+    * `legs` (list): List of route legs.
+    * `duration` (float): Total duration in seconds.
+    * `distance` (float): Total distance in meters.
+  * `waypoints` (list): Original waypoints and their optimized order.
+    * `location` (list): Longitude and latitude of the waypoint.
+    * `waypoint_index` (int): Index of the waypoint in the optimized route.
 
+**Request Example**
+```
+url = f"https://api.mapbox.com/optimized-trips/v1/mapbox/driving/103.77441438310554,1.3035546593332374;103.77611186756018,1.2989132429412726?roundtrip=false&source=first&destination=last&approaches=curb;curb&steps=true&access_token={MAPBOX_API}"
+response = requests.get(url)
+```
+### Directions API Endpoint
+* Endpoint: /directions/v5/mapbox/driving/{origin};{destination}
+* Method: GET
+* Description: Retrieve detailed directions between two bus stops.
+* Parameters:
+  * `origin` (string, required): Coordinates (longitude,latitude) of the starting point.
+  * `destination` (string, required): Coordinates (longitude,latitude) of the endpoint.
+  * `alternatives` (boolean, optional): Whether to include alternative routes (`true` or `false`).
+  * `geometries` (string, optional): Format of the returned geometry. Use geojson for easy plotting on maps.
+  * `overview` (string, optional): Level of detail for the returned route geometry. Options include full (high detail).
+  * `steps` (boolean, optional): If true, includes step-by-step directions.
+  * `access_token` (string, required): Your Mapbox access token.
+* Response Format:
+The response is in JSON format with the following main fields:
+  * `routes` (list): Contains detailed route information.
+    * `geometry` (object): GeoJSON object with route coordinates.
+    * `duration` (float): Total duration in seconds.
+    * `distance` (float): Total distance in meters.
+    * `legs` (list): Detailed instructions for each leg.
+  * `waypoints` (list): Start and end points with details.
 
-
+**Request Example**
+```
+url = f'https://api.mapbox.com/directions/v5/mapbox/driving/103.77441438310554,1.3035546593332374;103.77611186756018,1.2989132429412726?alternatives=false&geometries=geojson&language=en&overview=full&steps=true&access_token={MAPBOX_API}'
+response = requests.get(url)
+```
 
 
 # Docker Container 
