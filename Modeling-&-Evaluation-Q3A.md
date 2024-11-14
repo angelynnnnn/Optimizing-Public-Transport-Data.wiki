@@ -26,7 +26,7 @@ In particular, we note stark differences in usage across bus services and day of
 
 ![image](https://github.com/user-attachments/assets/d8df5806-5b4d-4fe6-b5bd-104ea876429d)
 
-It can be helpful to know the differences in travel durations depending on the bus service used. Linking back to users' responses regarding their satisfaction of factors such as frequency and punctuality, we can attempt to ...
+It can be helpful to know the differences in travel durations depending on the bus service used. Linking back to users' responses regarding their satisfaction of factors such as frequency and punctuality, we can attempt to evaluate if certain bus routes are too long, or if unnecessary locations are being covered, and more.
 
 ![image](https://github.com/user-attachments/assets/2d90cb72-9836-446a-b342-28172f108f6e)
 
@@ -39,7 +39,6 @@ Instead, a heatmap of bus stop location against time was used to indicate the po
 ![image](https://github.com/user-attachments/assets/f9188f9e-8384-4d0f-b2ea-dad371a04b3d)
 
 ![image](https://github.com/user-attachments/assets/24795ded-d2d3-471e-be6d-23fb340ff8ff)
-
 
 ## Factoring in User Clusters
 
@@ -73,4 +72,4 @@ Secondly, rather that simply using plain heatmaps to show geospatial relationshi
 
 # Additional Comments
 
-It can be observed across the various sections of analysis that the data is not entirely consistent with ISB Service operations. For one, looking at the number of trips across the day, there is an obvious absence of data for the 2100H - 2300H, even though the buses operate from 0700H - 2300H. Moreover, 
+It can be observed across the various sections of analysis that the data is not entirely consistent with ISB Service operations. For one, looking at the number of trips across the day, there is an obvious absence of data for the 2100H - 2300H, even though the buses operate from 0700H - 2300H. Moreover, the presence of many void entries should be noted. For instance, just from the bar graph displaying the count of trips at bus stops with respect to the A1 bus service, it can be clearly seen that 0 trips start from the location "Opp UHC", and also 0 trips end at the locations "PGP Terminal", "University Hall" and "YIH". Obviously, it does not make sense that there are locations where literally nobody boards/alights from. Therefore, we must acknowledge the limitations of our data, which very likely lacks entries for certain bus services/stops. The absence of essential data points further influences the generation of synthetic data, which emulates the spread of variables for the pre-existing data points.
