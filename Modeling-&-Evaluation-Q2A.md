@@ -1,4 +1,4 @@
-# Modelling
+# Modeling
 
 To perform the task of segmenting users and finding their unique needs and pain points, we wanted to find out if the data could be clustered into specific groups. To do this, we needed to do dimension reduction as there were too many features. Hence, we considered both dimension reduction techniques, clustering techniques and models to show the unique needs and pain points of each user segment. 
 
@@ -15,7 +15,7 @@ Boxplot: a method for demonstrating visually the locality and groups of numerica
 Bar graphs: A bar graph presents categorical data with rectangular bars with heights or lengths proportional to the values that they represent.    
 
 ## Model Selection criteria
-We wanted to select models where the results could be interpreted and visualised easily. However, the data had a lot of features, making our data very high-dimensional, especially after doing one-hot encoding for nominal categories.
+We wanted to select models where the results could be interpreted and visualised easily. Since our data had a lot of features, making our data very high-dimensional, especially after doing one-hot encoding for nominal categories, we wanted to easily visualise clusters in a 2-dimensional or 3-dimensional space.
 
 PCA and t-SNE both involve reducing high-dimensional data. PCA aims to find a new set of axes (principal components) such that the first few axes explain the maximum variance in the dataset. The variance that should be captured is recommended to be 70-80%. After performing PCA on the data, we found that we would need at least 7 principal components to capture the recommended amount of variance. Since the principal components' axes are a combination of different features, doing K-Means clustering on the data after doing PCA would become very hard to interpret.
 
@@ -30,7 +30,7 @@ The goal of t-SNE is to reduce the number of dimensions of a dataset while prese
 
 Before running t-SNE, we encoded the categorical data and standardised all of the data, and set the perplexity value to 30. After applying t-SNE, we were able to visualise clusters in a 2-dimensional space. However, since the t-SNE axes do not have a specific meaning, we tried to find out what the clusters are distinguished on by colour-coding features, one at a time, and seeing if the colour of the clusters are distinct. The feature that made the clusters look the most distinct is the users' primary purpose of travel.
 
-Boxplots are is a graphical representation of the distribution of numerical data through its spread, center, and any potential outliers. Boxplots are especially useful for comparing distributions across different categories or groups.
+Boxplots are a graphical representation of the distribution of numerical data through its spread, center, and any potential outliers. 
 
 
 
