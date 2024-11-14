@@ -8,6 +8,6 @@ In the case of the NUS ISB Service, some key areas that are worth analysing incl
 * Highly (under-)utilised locations, bus stops to be more specific
 * Popular/Unpopular routes, as a derivative of the earlier point
 
-Taking into account the existence of user clusters can also be beneficial in identifying user-specific trends and allow us to cater to the needs of each subgroup of ISB Service users more adequately.
+These factors will allow us to determine if the current resource allocation i.e quantity and frequency of buses is sufficient to cater to the needs of all concurrent users. Furthermore, it enables us to look at the sufficiency of existing routes and consider the optimisation of bus routes, in terms of the need for specific bus stops, as well as adjustments to buses' pathing and scheduling to reduce costs of operation. In addition, taking into account the existence of user clusters can also be beneficial in identifying user-specific trends and allow us to cater to the needs of each subgroup of ISB Service users more adequately.
 
 ## Analysis and Visualisation
