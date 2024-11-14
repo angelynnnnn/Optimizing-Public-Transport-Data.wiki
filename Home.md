@@ -19,18 +19,18 @@ In the collaborative phase, all team members actively contributed to the formula
 
 [Lee Zheng Xian Owen](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q3A) - Visualisation and analysis of data to obtain travel pattern information and insights, data cleaning and synthesis refinement
 
-[Teo Jing Kiat](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q1-Optional) - Machine Learning Model Developer for User Behavior and Satisfaction, Docker Creation, Open ended feedback Sentiment Analysis, and Wiki Creation
+[Teo Jing Kiat](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q1-Optional) - Machine Learning Model Developer for User Behavior and Satisfaction, Docker Creation, Open-ended feedback Sentiment Analysis, and Wiki Creation
 
 
 ### Subgroup B, focusing on System Optimization and Forecasting analysis:
 
 [Lee Jing Hui Megan](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q1C) - Demand Forecasting, Data Cleaning
 
-[Guo Hongyi](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q2B) - Optimization model, Simulation
+[Guo Hongyi](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q2B) - Optimization model, Simulation, Generation of synthetic data
 
 [Chan Mu Jie](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q1C) - Optimized capacity allocation, Simulation
 
-[Angelyn Lee En Qi](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q1B) - Demand Forecasting
+[Angelyn Lee En Qi](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q1B) - Demand Forecasting, Generation of synthetic data
 
 
 # Quick Links to Key Section
