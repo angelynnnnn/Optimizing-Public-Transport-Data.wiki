@@ -10,11 +10,9 @@ In the case of the NUS ISB Service, some key areas that are worth analysing incl
 
 These factors will allow us to determine if the current resource allocation i.e quantity and frequency of buses is sufficient to cater to the needs of all concurrent users. Furthermore, it enables us to look at the sufficiency of existing routes and consider the optimisation of bus routes, in terms of the need for specific bus stops, as well as adjustments to buses' pathing and scheduling to reduce costs of operation. In addition, taking into account the existence of user clusters can also be beneficial in identifying user-specific trends and allow us to cater to the needs of each subgroup of ISB Service users more adequately.
 
-# Analysis and Visualisation
+# (use of models not required in this section, so explain choice of models)
 
 ## General Travel Patterns
-
-First, we observe the travel patterns as a whole to identify areas to focus on.
 
 ![image](https://github.com/user-attachments/assets/0caafbc1-6d3f-4992-b905-7db71c98a3c5)
 
