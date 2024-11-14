@@ -26,7 +26,10 @@ To find out each user segment's needs and pain points, we asked users to rank th
 We considered using bar graphs to compare the mean rankings of each feature among the different groups. However, the mean values were very similar across the groups. Hence, we considered using box plots as it shows the interquartile range instead, and it was thus easier to identify differences across the user segments.
 
 # Detailed Description of the chosen Models
-t-SNE allowed us to visualize clusters in our data even if we are not sure what the clusters are based on. We are able to visually inspect the plot for any clear separations or groupings of data points, which might indicate clusters. These could represent groups with similar features or behaviors that weren’t obvious in the original high-dimensional feature space. We were able to manually colour-code features to check which whether the clusters we
+Before running t-SNE, we encoded the categorical data and standardised all of the data, and set the perplexity value to 30. After applying t-SNE, we were able to visualise our data in a 2-dimensional space. We tried to colour-code various features, one at a time, to see if the clusters are distinguished based on that particular feature. 
+
+Box plots allowed us to see how the different user segments' ranked features 
+
 
 ## Model performance metrics and interpretation
 
