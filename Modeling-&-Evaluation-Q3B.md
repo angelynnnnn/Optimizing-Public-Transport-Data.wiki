@@ -52,6 +52,7 @@ Assumption of Demand Fulfillment: The model assumes that by meeting the demand a
 
 Lack of Real-Time Demand Data for Express Bus: Since demand for the express bus is estimated using a ratio, it may not always accurately reflect the actual demand. This limitation can be addressed by calculating demand as the number of people that take trips between the stops in the express bus route, which we did not do due to the extensive computational resources and a large amount of processing time required. 
 
+Shorter Time Interval: The model currently operates on shorter time intervals of 15 minutes, aiming to account for the dynamic nature of demand fluctuations. While this approach can capture rapid changes, it may not provide the most meaningful insights for bus operators. Shorter intervals can make it challenging to address broader demand patterns or sustained peaks, which are often more relevant for practical scheduling and resource allocation. This can be addressed by considering demand over a longer period of time, focusing on the top 5 peak demand windows per day or multiple days, helping operators plan for the highest-impact periods without being overwhelmed by minor fluctuations.
 
 ## Suggestions for Model Improvements
 
