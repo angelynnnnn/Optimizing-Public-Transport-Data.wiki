@@ -17,9 +17,9 @@ Bar graphs: A bar graph presents categorical data with rectangular bars with hei
 ## Model Selection criteria
 We wanted to select models where the results could be interpreted and visualised easily. Since our data had a lot of features, making our data very high-dimensional, especially after doing one-hot encoding for nominal categories, we wanted to easily visualise clusters in a 2-dimensional or 3-dimensional space.
 
-PCA and t-SNE both involve reducing high-dimensional data. PCA aims to find a new set of axes (principal components) such that the first few axes explain the maximum variance in the dataset. The variance that should be captured is recommended to be 70-80%. After performing PCA on the data, we found that we would need at least 7 principal components to capture the recommended amount of variance. Since the principal components' axes are a combination of different features, doing K-Means clustering on the data after doing PCA would become very hard to interpret.
+PCA and t-SNE are both techniques used to reduce the dimensionality of high-dimensional data. PCA finds a new set of axes, called principal components, that maximize the variance in the data. Typically, it’s recommended to capture 70-80% of the variance to ensure a good representation of the dataset. In our case, achieving this level of variance required at least 7 principal components. However, because the principal components are combinations of original features, applying K-Means clustering after PCA makes interpretation challenging.
 
-t-SNE, on the other hand, allowed us to visualize clusters in our data even if we are not sure what the clusters are based on. We are able to visually inspect the plot for any clear separations or groupings of data points, which might indicate clusters. These could represent groups with similar features or behaviors that weren’t obvious in the original high-dimensional feature space. 
+On the other hand, t-SNE provided a clearer way to visualize potential clusters within the data, even when dealing with complex high-dimensional structures. By visualizing the data in two or three dimensions, t-SNE allowed us to spot distinct groupings or patterns that were not apparent in the original space. This visual approach gave us valuable insights into possible clusters of similar behaviors or characteristics without the interpretive difficulties associated with PCA and K-Means clustering. Therefore, t-SNE was a more intuitive choice for exploring our data’s underlying structure.
 
 We considered using bar graphs to compare the mean rankings of each feature among the different groups. However, the mean values were very similar across the groups. Hence, we considered using box plots as it shows the interquartile range instead, and it was thus easier to identify differences across the user segments.
 
@@ -30,14 +30,14 @@ The goal of t-SNE is to reduce the number of dimensions of a dataset while prese
 
 Before running t-SNE, we encoded the categorical data and standardised all of the data, and set the perplexity value to 30. After applying t-SNE, we were able to visualise clusters in a 2-dimensional space. However, since the t-SNE axes do not have a specific meaning, we tried to find out what the clusters are distinguished on by colour-coding features, one at a time, and seeing if the colour of the clusters are distinct. The feature that made the clusters look the most distinct is the users' primary purpose of travel.
 
-Boxplots are a graphical representation of the distribution of numerical data through its spread, center, and any potential outliers. 
-
-
-
-Box plots allowed us to see how the different user segments' ranked features 
-
+Box plots provide a visual representation of the interquartile range, highlighting the spread and distribution of the data. This made it easier to identify subtle differences between user segments, as box plots show not only the central tendency but also the variability within each group.
 
 ## Model performance metrics and interpretation
+Since t-SNE and boxplots are tools used primarily for visualization and data analysis rather than traditional model performance evaluation, there was not any performance metrics to measure their performance on. However, there were some aspects that we considered when interpreting the output of t-sne and the boxplots.
+
+For t-sne, we used visual assessment to verify that the clusters are actually distinct. Clear separation between groups indicates that the data has structure in a lower-dimensional space, and clusters with more tightly packed points suggest stronger relationships between those data points. Additionally, we tried various perplexity values. Perplexity is a hyperparameter that controls the balance between local and global structure. A good perplexity value leads to better separability in the plot, but is not a performance score. Through trial-and-error, we chose to set the value to 30.
+
+For boxplots, the key components are the median (the central line), the interquartile range (the box), the whiskers, and outliers. A wider interquartile indicates greater variability in a segment, and if the median is not centered within the box, it shows skewness. Symmetric boxes with whiskers of similar length on both sides suggest normally distributed data, whereas asymmetric plots suggest skewed data.
 
 # Evaluation
 
