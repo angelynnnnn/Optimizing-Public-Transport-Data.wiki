@@ -42,8 +42,8 @@ Model Performance Metrics:
 
 Key aspects of the model output:
 
-* Number of Buses per Route: The model predicts how many buses are required for each specific route based on factors like time of day, route characteristics, and expected demand.
-* Total Number of Buses: The model provides the total number of buses needed across all routes during the specified time period, which is the sum of the buses allocated to each route. This allows for better planning of fleet utilization, helping to reduce idle buses and avoid fleet shortages.
+* Number of Buses per Route: Number of buses required for each specific route based on factors like time of day, route characteristics, and expected demand.
+* Total Number of Buses: Total number of buses needed across all routes during the specified time period, which is the sum of the buses allocated to each route. This allows for better planning of fleet utilization, helping to reduce idle buses and avoid fleet shortages.
 
 ## Limitations of the Current Approach
 Assumption of Demand Fulfillment: The model assumes that by meeting the demand at the highest-demand stop, demand at other stops will automatically be fulfilled. While this is a reasonable assumption in most cases, it may not always hold true, especially in more complex routes with varied passenger flows. One possible method of addressing this would be to using origin-destination (OD) flow models to track how passengers move along the route, better predicting the demand at each stop without over-relying on the highest-demand stop.
