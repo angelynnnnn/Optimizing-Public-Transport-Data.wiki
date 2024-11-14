@@ -12,3 +12,14 @@ These factors will allow us to determine if the current resource allocation i.e 
 
 ## Analysis and Visualisation
 
+First, we observe the following basic trends and travel patterns:
+
+![image](https://github.com/user-attachments/assets/0caafbc1-6d3f-4992-b905-7db71c98a3c5)
+ 
+Here, the peculiarity of the number of trips using service "E" can be observed. Further confirmation indicated a total number of 2 trips present, which when compared to the data set's size of 60,000 entries, is highly insignificant. Hence, entries for service "E" will be omitted in later sections and analysis, as there is insufficient data to support any trends/travel patterns involving this service, as well as for ease of visualisation.
+
+![image](https://github.com/user-attachments/assets/63196ea6-dbde-4a38-876f-9f63d895acc5)
+
+![image](https://github.com/user-attachments/assets/babb7211-d77b-4773-9d84-7781c6ce0924)
+
+![image](https://github.com/user-attachments/assets/813db032-8151-46b6-b352-080494043bb2)
