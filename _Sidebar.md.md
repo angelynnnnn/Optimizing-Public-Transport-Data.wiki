@@ -18,4 +18,4 @@
 - [12. Future Work](Future-Work)
 - [13. Lessons Learned](Lessons-Learned)
 - [14. References](References)
-- [15. Appendices](Appendices)
+- [15. Appendix](Appendix)
