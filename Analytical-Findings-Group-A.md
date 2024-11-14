@@ -2,7 +2,7 @@
 
 ### (a) Factors that affect satisfaction levels.
 
-The Decision Tree Classifier results showed that "prioritize_bus_route_coverage" has the highest importance score, indicating it plays the largest role in determining overall satisfaction according to the model. Other significant factors include "punctuality," "coverage," "safety," and "crowdedness," with lower importance scores suggesting a relatively smaller but still relevant impact on predictions. This analysis helps identify the key drivers of satisfaction within your data.
+The Decision Tree Classifier results showed that "prioritize_bus_route_coverage" has the highest importance score, indicating it plays the largest role in determining overall satisfaction according to the model. Other significant factors include "punctuality," "coverage," "safety," and "crowdedness," with lower importance scores suggesting a relatively smaller but still relevant impact on predictions.
 
 ### (b) Propose metrics for tracking user satisfaction over time.
 
