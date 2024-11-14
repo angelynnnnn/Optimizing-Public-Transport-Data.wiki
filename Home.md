@@ -17,7 +17,7 @@ In the collaborative phase, all team members actively contributed to the formula
 
 [Lim Minyi](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q2A) - Segmented users and found their unique needs and pain points, cleaned data
 
-[Lee Zheng Xian Owen](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q3A) - Visualisation and analysis of data to obtain travel pattern information and insights
+[Lee Zheng Xian Owen](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q3A) - Visualisation and analysis of data to obtain travel pattern information and insights, data cleaning and synthesis refinement
 
 [Teo Jing Kiat](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q1-Optional) - Machine Learning Model Developer for User Behavior and Satisfaction, Docker Creation, Open ended feedback Sentiment Analysis, and Wiki Creation
 
