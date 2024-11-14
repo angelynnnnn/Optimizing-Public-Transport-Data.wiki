@@ -41,6 +41,8 @@ After applying t-SNE to the data, we found that when segmenting the data based o
 ### (B) Needs and pain points
 We used box plots to compare the rankings of 
 
+## Question 3
+
 ## Optional Question 1
 
 Due to the limited dataset size, the findings derived from Latent Dirichlet Allocation (LDA) and K-means Clustering should be viewed as preliminary observations rather than definitive insights. With more data, we would expect these models to produce more reliable and robust themes.
