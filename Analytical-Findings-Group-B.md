@@ -12,7 +12,7 @@ These correlations highlight that location and time are the primary factors infl
 
 ![image](https://github.com/user-attachments/assets/18bc8e3a-09bf-4c54-bb2f-a03b41986666)
 
-We delved further by looking at the correlation for time_based factors such as whether or not its peak, the hour and minute of the start of their journey as well as the day of the week the journey was carried out.
+We delved further by looking at the correlation for time_based factors such as whether or not its weekends, the hour and minute of the start of their journey as well as the day of the week the journey was carried out.
 
 
 ![image](https://github.com/user-attachments/assets/504a2e23-6549-4048-a701-b4ca26e14477)
