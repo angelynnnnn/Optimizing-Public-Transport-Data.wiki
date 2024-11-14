@@ -21,7 +21,7 @@ The small and skewed original dataset impacted the quality of our synthetic data
 
 Balancing this project with other academic responsibilities, such as exams and coursework from different modules, made coordination challenging. It was difficult to align everyone’s schedule to work collaboratively on the same tasks at the same time. To manage this, we assigned each team member specific questions and domains to focus on, allowing them to work independently. After establishing a clean and synthetic dataset, each member took ownership of a particular aspect of the modeling and analysis, working at their own pace but with clear deliverables. This distributed approach enabled us to progress effectively, while maintaining accountability and minimizing delays due to scheduling conflicts.
 
-#5. Weekly Fluctuation in Shuttle Use
+### 5. Weekly Fluctuation in Shuttle Use
 
 To simulate possible variations across different weeks, we incorporated assumptions regarding high-demand periods (like exam weeks) and tested model responses under various scenarios. This proactive testing approach allows us to approximate how the model might respond to real-world fluctuations even with limited data coverage.
 Dependency on Module Locations and Availability:
