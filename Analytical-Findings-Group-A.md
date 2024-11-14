@@ -30,7 +30,7 @@ For safety and crowdedness:
 
 As our data collected was small and did not have equal number of responses from different demographics, the synthetic data generated from it may also not be representative of the population in NUS. With more accurate data, there may be other features where users could be better segmented and have more distinct and varied needs and pain points.
 
-### User Segmentation
+### (A) User Segmentation
 After applying t-SNE to the data, we found that when segmenting the data based on the feature 'primary_purpose', which indicated the users' primary purpose of travel, the clusters looked most distinct. Hence, users can be segmented into 5 groups, which are:
 1) Travelling to attend class
 2) Travelling to attend work
@@ -38,12 +38,8 @@ After applying t-SNE to the data, we found that when segmenting the data based o
 4) Travelling to attend extracurriculars
 5) Travelling to access campus facilities like the library or gym
 
-### Needs and pain points
-
-As mentioned above, our data was not very varied. As such, we used box-plots
-To analyse each user segment's needs and pain points, I used box plots
-
-We found that those who are travelling to class are influenced by cost 
+### (B) Needs and pain points
+We used box plots to compare the rankings of 
 
 ## Optional Question 1
 
