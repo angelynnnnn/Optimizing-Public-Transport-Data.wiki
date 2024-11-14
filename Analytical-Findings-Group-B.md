@@ -1,6 +1,7 @@
 # Question 1: 
 
-### (b) Identify key factors influencing demand fluctuations. 
+### (b) Key factors influencing demand fluctuations
+By plotting the correlation matrix of consumer based features and the counts, we can see that there is the highest correlation
 ![image](https://github.com/user-attachments/assets/18bc8e3a-09bf-4c54-bb2f-a03b41986666)
 
 
