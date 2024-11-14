@@ -5,10 +5,6 @@
 ○ Detailed description of the chosen model(s)
 ○ Model performance metrics and interpretation
 
-6. Evaluation
-○ Evaluation of model performance against business objectives
-○ Limitations of the current approach
-○ Suggestions for model improvements
 
 
 To perform my task of segmenting users and finding their unique needs and pain points, I wanted to find out if the data could be clustered into specific groups. To do this, I needed to do dimension reduction as there were too many features. Hence, I considered both dimension reduction techniques, clustering techniques and models to show the unique needs and pain points of each user segment.
@@ -28,9 +24,17 @@ Bar graphs: A bar graph presents categorical data with rectangular bars with hei
 ## Model Selection criteria
 We wanted to select models where the results could be interpreted and visualised easily. However, the data had a lot of features, making our data very high-dimensional, especially after doing one-hot encoding for nominal categories.
 
-PCA and t-SNE both involve reducing high-dimensional data. PCA aims to find a new set of axes (principal components) such that the first few axes explain the maximum variance in the dataset. The variance that should be captured is recommended to be 70-80%. After performing PCA on the data, we found that we required at least 7 principal components to capture the recommended amount of variance. Since the principal components' axes are a combination of different features, clustering data based on PCA proved to be hard to interpret.
+PCA and t-SNE both involve reducing high-dimensional data. PCA aims to find a new set of axes (principal components) such that the first few axes explain the maximum variance in the dataset. The variance that should be captured is recommended to be 70-80%. After performing PCA on the data, we found that we required at least 7 principal components to capture the recommended amount of variance. Since the principal components' axes are a combination of different features, clustering data after doing PCA would become very hard to interpret.
 
-t-SNE allowed us to visualise the data in a 2-dimensional space
+t-SNE allowed us to visualize clusters in our data even if we are not sure what the clusters are based on. We are able to visually inspect the plot for any clear separations or groupings of data points, which might indicate clusters. These could represent groups with similar features or behaviors that weren’t obvious in the original high-dimensional feature space. We were able to manually colour-code features to check which whether the clusters we
 
 # Detailed Description of the chosen Models
+
+## Model performance metrics and interpretation
+
+# Evaluation
+## Evaluation of model performance against business objectives
+## Limitations of the current approach
+## Suggestions for model improvements
+
 
