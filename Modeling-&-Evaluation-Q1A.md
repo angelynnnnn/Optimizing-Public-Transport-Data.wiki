@@ -16,7 +16,7 @@ We used several metrics to measure how well our model worked. Accuracy gave us a
 
 Lastly, we analyzed feature importance values, which showed us which factors were most important for predicting satisfaction. The results revealed that prioritizing bus route coverage had the largest impact on user satisfaction, followed by punctuality and safety. This insight could guide efforts to improve the campus bus system by focusing on these top areas that users care about most.
 
-### Evaluation
+# Evaluation
 
 ## Evaluation of Model Performance Against Business Objectives
 The model’s primary objective was to provide insights into user satisfaction with the campus bus system, particularly by identifying key factors contributing to dissatisfaction. This aligns with the broader business objective of enhancing overall user satisfaction and improving specific areas of service. The decision tree model performed well, highlighting the most important factors like bus route coverage, punctuality, and safety, which can be directly targeted for improvement. The model’s ability to capture dissatisfied users, even with imbalanced data, makes it a valuable tool for guiding decisions about which aspects of the service to prioritize.
