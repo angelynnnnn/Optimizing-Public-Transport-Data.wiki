@@ -10,9 +10,11 @@ In the case of the NUS ISB Service, some key areas that are worth analysing incl
 
 These factors will allow us to determine if the current resource allocation i.e quantity and frequency of buses is sufficient to cater to the needs of all concurrent users. Furthermore, it enables us to look at the sufficiency of existing routes and consider the optimisation of bus routes, in terms of the need for specific bus stops, as well as adjustments to buses' pathing and scheduling to reduce costs of operation. In addition, taking into account the existence of user clusters can also be beneficial in identifying user-specific trends and allow us to cater to the needs of each subgroup of ISB Service users more adequately.
 
-# (use of models not required in this section, so explain choice of models)
+# Explanation of Visualisation Choices
 
 ## General Travel Patterns
+
+First, we need to look at general travel patterns to decide which areas will yield more valuable insights upon analysis. One of the most relevant statistics for illustrating general travel patterns exhibited by users of the ISB Service is the count, or number of trips. The data can easily be stored in data frames and read directly from there for further analysis. For the purpose of better readability and showing and emphasising contrast between variables, visualisations such as bar charts and line graphs were used.
 
 ![image](https://github.com/user-attachments/assets/0caafbc1-6d3f-4992-b905-7db71c98a3c5)
 
@@ -26,7 +28,9 @@ These factors will allow us to determine if the current resource allocation i.e 
 
 ## Suggestions for Improvements in Analysis
 
-Most notably, 
+There are 2 main areas of improvement. Firstly, (time: smaller interval size, more intervals)
+
+Secondly, (choice of plain heatmap -> better would be to use packages such as folium)
 
 ## Additional Comments
 
