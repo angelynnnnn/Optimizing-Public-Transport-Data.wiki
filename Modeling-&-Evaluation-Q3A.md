@@ -2,4 +2,12 @@
 
 When we consider the optimisation of transport services such as the NUS ISB Service, it is only natural that we look at the efficiency of such services in performing their main function, that is, to bring users from their current location to their desired destination. In order to identify possible/ideal areas of focus and/or improvement, understanding users' travel patterns is crucial to deriving the demands of consumers with respect to the service's ability to carry out its main purpose. 
 
+In the case of the NUS ISB Service, some key areas that are worth analysing include:
+* The distribution of bus usage across all provided services
+* The existence of peak periods across specific time periods
+* Highly (under-)utilised locations, bus stops to be more specific
+* Popular/Unpopular routes, as a derivative of the earlier point
+
+Taking into account the existence of user clusters can also be beneficial in identifying user-specific trends and allow us to cater to the needs of each subgroup of ISB Service users more adequately.
+
 ## Analysis and Visualisation
