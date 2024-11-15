@@ -1,6 +1,5 @@
 # Group A (User Behavior and Satisfaction)
 
-## Optional Question 1 
 
 ### Modeling Techniques Considered
 1. Laten Dirichlet Allocation (LDA) - A probabilistic model used to uncover topics within open-ended responses, enabling us to identify common themes.
