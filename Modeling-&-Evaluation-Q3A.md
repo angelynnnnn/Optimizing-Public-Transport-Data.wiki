@@ -16,35 +16,39 @@ For the purpose of analysis, rather than using models, different visualisation t
 
 ## General Travel Patterns
 
-First, we need to look at general travel patterns to decide which areas will yield more valuable insights upon analysis. One of the most relevant statistics for illustrating general travel patterns exhibited by users of the ISB Service is the count, or number of trips. The data can easily be stored in data frames and read directly from there for further analysis. For the purpose of better readability and showing and emphasising contrast between variables, visualisations such as bar charts and line graphs were used.
+First, we need to look at general travel patterns to decide which areas will yield more valuable insights upon analysis. One of the most relevant statistics for illustrating general travel patterns exhibited by users of the ISB Service is the count, or number of trips. The data can easily be stored in data frames and read directly from there for further analysis. For the purpose of better readability and showing and emphasising contrast between variables, visualisations such as bar charts and line graphs were used, as can be seen below.
 
-![image](https://github.com/user-attachments/assets/0caafbc1-6d3f-4992-b905-7db71c98a3c5)
+With regards to transport-related issues, time is also an important factor to consider. Here, we wanted to identify peak and lull periods for the bus services, and so again, the count of trips is an important statistic. Since time is a continuous variable, it is better to visualise the relationship between number of trips and time with continuous histograms or line plots. Eventually, line graphs were chosen for better readability, since the initial time interval used is relatively large.
 
-![image](https://github.com/user-attachments/assets/63196ea6-dbde-4a38-876f-9f63d895acc5)
-
-In particular, we note stark differences in usage across bus services and day of the week. From here, we can attempt to identify peak hours and lull periods for bus usage, splitting further by bus service number and day of the week to check for differences across these variables, as shown below:
-
-![image](https://github.com/user-attachments/assets/813db032-8151-46b6-b352-080494043bb2)
-
-![image](https://github.com/user-attachments/assets/d8df5806-5b4d-4fe6-b5bd-104ea876429d)
-
-It can be helpful to know the differences in travel durations depending on the bus service used. Linking back to users' responses regarding their satisfaction of factors such as frequency and punctuality, we can attempt to evaluate if certain bus routes are too long, or if unnecessary locations are being covered, and more.
-
-![image](https://github.com/user-attachments/assets/2d90cb72-9836-446a-b342-28172f108f6e)
+It can be helpful to know the differences in travel durations depending on the bus service used. Linking back to users' responses regarding their satisfaction of factors such as frequency and punctuality, we can attempt to evaluate if certain bus routes are too long, or if unnecessary locations are being covered, and more. Once more, the count of trips is a useful statistic for us to visualise, and since our survey data recorded trip durations as categorical variables, bar charts were used. In addition, the trip duration categories are ordered in ascending manner, enabling a mild emulation of a distribution curve, beyond serving as a more logical presentation format.
 
 ## Bus Stop Population
 
-Initially, raw heatmaps indicating boarding and alighting locations, or equivalently start and end points, were considered to highlight frequently-taken routes. However, due to the overlap of portions of bus routes across bus services, as well as the large number of bus stops in NUS that would cause the heatmaps to be incredibly large, dense and hence hardly readable, this manner of heatmap visualisation was ruled out. 
+Initially, raw heatmaps indicating boarding and alighting locations, or equivalently start and end points, were considered to highlight frequently-taken routes. However, due to the overlap of portions of bus routes across bus services, as well as the large number of bus stops in NUS that would cause the heatmaps to be incredibly large, dense and hence hardly readable, this manner of heatmap visualisation was ruled out. Instead, a heatmap of bus stop location against time was used to indicate the population density at each bus stop within specific time intervals, in combination with bar charts for each bus service indicating the popularity of bus stops for starting/ending trips.
 
-Instead, a heatmap of bus stop location against time was used to indicate the population density at each bus stop within specific time intervals, in combination with bar charts for each bus service indicating the popularity of bus stops for starting/ending trips. Below is an example with the A1 bus service:
+## Factoring in User Clusters
+
+From the earlier [section](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q2A), we have discovered that users can be clustered most distinctly based on their purpose of travel/bus usage. It is therefore helpful for us to reapply the prior visualisations, now additionally grouping by the primary purpose of bus usage, to observe potential difference across different clusters of users in terms of their average travel patterns.
+
+Lastly, not only do we want to observe possible variance across user clusters in terms of unique peak hours, we want to pinpoint the peak periods more accurately by splitting up the current time intervals of 1 hour into smaller, more numerous time intervals of 10 minutes. Hence, we reapply the data onto the line graph over time, except this time we use smaller time intervals.
+
+Overall, these visualisations serve as a tangible, more easily digestible representation of trends and travel patterns within our data. The key findings and further analysis can be found in the later [Analytical Findings](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Analytical-Findings-Group-A) page.
+
+## Sample Visualisations for General Travel Patterns
+
+![image](https://github.com/user-attachments/assets/0caafbc1-6d3f-4992-b905-7db71c98a3c5)
+
+![image](https://github.com/user-attachments/assets/813db032-8151-46b6-b352-080494043bb2)
+
+![image](https://github.com/user-attachments/assets/2d90cb72-9836-446a-b342-28172f108f6e)
+
+## Sample Visualisations for Bus Stop Population
 
 ![image](https://github.com/user-attachments/assets/f9188f9e-8384-4d0f-b2ea-dad371a04b3d)
 
 ![image](https://github.com/user-attachments/assets/24795ded-d2d3-471e-be6d-23fb340ff8ff)
 
-## Factoring in User Clusters
-
-From the earlier [section](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Modeling-&-Evaluation-Q2A), we have discovered that users can be clustered most distinctly based on their purpose of travel/bus usage. It is thereby helpful for us to reapply the prior visualisations, now additionally grouping by the primary purpose of bus usage, to observe potential difference across different clusters of users in terms of their average travel patterns.
+##
 
 ![image](https://github.com/user-attachments/assets/a0ad9b49-c87a-4bc7-9d75-b3b751e81be6)
 
@@ -58,13 +62,7 @@ From the earlier [section](https://github.com/angelynnnnn/Optimizing-Public-Tran
 
 ![image](https://github.com/user-attachments/assets/79bb8c2e-a582-4e67-a3c2-b59777aa10ee)
 
-Unsurprisingly, bus usage is dominated by users commuting to classes because the vast majority of users is expected to be the student body, not to mention that NUS, as an institution of education, should have classes as its primary activity on campus grounds. In addition, aside from users commuting to class, we start to see some variance in terms of where users are starting and ending their trips, as well as the time of such occurrences.
-
-Next, not only do we want to observe possible variance across user clusters in terms of unique peak hours, we want to pinpoint the peak periods more accurately by splitting up the current time intervals of 1 hour into smaller, more numerous time intervals of 10 minutes.
-
 ![image](https://github.com/user-attachments/assets/7f9787ad-7b66-4e1d-9d08-0eaea06ea6a5)
-
-Overall, these visualisations serve as a tangible, more easily digestible representation of trends and travel patterns within our data. The key findings and further analysis can be found in the later [Analytical Findings](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Analytical-Findings-Group-A) page.
 
 # Suggestions for Improvements in Analysis
 
