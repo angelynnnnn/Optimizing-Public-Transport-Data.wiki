@@ -56,4 +56,4 @@ Optimize Model Parameters Regularly: As new data is collected, it would be benef
 
 
 ## Disclaimer
-Due to the limited size of our survey response dataset, the evaluation metrics for different models may not provide fully accurate or reliable measures of model performance. While efforts were made to expand the dataset through synthetic data generation, the small number of initial responses restricts the models’ ability to capture the full range of user behavior and sentiment patterns.
+Due to the limited size of our survey response dataset, the evaluation metrics for different models may not provide fully accurate or reliable measures of model performance. While efforts were made to expand the dataset through synthetic data generation, the open feedback portion was not being generated since the addition of generation of open feedback increased the synthetic data generation time exponentially. 
