@@ -20,6 +20,7 @@ In selecting the model, the following criteria were prioritized:
 
 **Ability to Handle Multivariate Data:** Since demand for the ISB service is influenced by multiple factors (e.g., time of day, day of the week, weather), the model needed to handle multivariate inputs and understand how these features interact.
 
+**Adaptability to Nonlinear Patterns:** Demand for bus services is influenced by complex, nonlinear relationships between features, such as the interaction between time of day, location, and specific bus routes.
 
 ### Detailed description of the chosen model(s)
 
