@@ -23,6 +23,27 @@ In selecting the model, the following criteria were prioritized:
 
 ### Detailed description of the chosen model(s)
 
+#### Multivariate Inputs:
+The model uses a variety of features to capture temporal, location-based, and service-specific influences on demand. The input features include:
+
+`is_weekend`: A binary indicator (1 for weekends, 0 for weekdays) to account for differences in weekday vs. weekend demand patterns.
+
+`hour`: The hour of the day when the journey began, capturing broad temporal variations, such as peak hours.
+
+`minute`: The exact minute mark within the hour, accounting for finer-grained time-dependent patterns in demand.
+
+`is_peak`: A binary variable (1 for peak hours, 0 otherwise), representing periods of high demand, such as class start and end times.
+
+`day_of_the_week`: Encodes the specific day of the week (Monday through Sunday), to capture recurring weekly demand trends.
+
+`bus_stop_board`: The specific bus stop where passengers boarded, reflecting location-based variations in ridership.
+
+`ISB_Service`: The bus service used (e.g., A1, D2), capturing route-specific demand dynamics.
+
+These features collectively form a multivariate time series, where the target variable (demand) is predicted based on its dependency on these features.
+
+#### Model Architecture and Hyperparameters:
+
 Considering our dataset, we wanted to use a time-dependent model that caters to multivariate data. The final model is an LSTM-based neural network structured as follows:
 
 **LSTM Layers:** Two layers with 50 units each to capture both short-term and long-term dependencies in the sequence data.
@@ -34,7 +55,6 @@ Considering our dataset, we wanted to use a time-dependent model that caters to 
 **Custom Loss Function:** A custom loss function that penalizes negative predictions ensures realistic, non-negative predictions of demand. It uses Mean Squared Error as the backbone loss function.
 
 The model’s parameters, including batch size, number of epochs, and optimizer (Adam), were fine-tuned through cross-validation. 
-
 
 
 ### Model performance metrics and interpretation
