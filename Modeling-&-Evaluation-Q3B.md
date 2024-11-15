@@ -6,8 +6,6 @@ Our goal is to optimize bus capacity allocation for the NUS Internal Shuttle Bus
 
 * Linear Programming (LP): A mathematical method used to determine the optimal allocation of buses, minimizing the number of buses used while meeting the demand at each stop.
 
-* Greedy Algorithms: An optimization approach where buses are allocated iteratively, always assigning to the highest-demand stops first.
-
 Ultimately, a **Rule-Based Heuristic model** was chosen for its simplicity and effectiveness in managing demand across various bus stops while adhering to the constraints of limited resources.
 
 ## Model Selection Criteria
@@ -24,14 +22,14 @@ Bus Journey Calculation: First, we calculate how many trips a bus can take per t
 
 Demand-Driven Allocation: Buses are allocated to routes based on the stop with the highest demand. This assumption is made under the premise that if we cater to the highest-demand stop, demand at other stops along the route will be met as well, due to the cyclical nature of passengers getting on and off the bus.
 
-Express Bus Demand Calculation: The demand for the express bus is calculated using a ratio of the total demand at the bus stops the express bus serves. Since we do not have direct demand data for the express bus, a ratio is applied to estimate the demand, with the assumption that the express bus will alleviate congestion at high-demand hotspots. The ratio suggests an estimated number of passengers who would choose the express bus based on possible factors, such as convenience, reduced travel time, or reduced congestion on regular routes.
+Express Bus Demand Calculation: The demand for the express bus is calculated using a ratio of the total demand at the bus stops the express bus serves. Since we do not have direct demand data for the express bus, a ratio is applied to estimate the demand, with the assumption that the express bus will alleviate congestion at high-demand hotspots. The ratio suggests an estimated number of passengers who would choose the express bus based on possible factors, such as convenience, reduced travel time, or reduced congestion on regular routes. 
 
-Iterative Optimization: The model uses an iterative approach to optimize bus allocation, adjusting the demand ratios and recalculating the number of buses assigned to each route and the express bus until the number of buses required is minimized.
+Iterative Optimization: The model uses an iterative approach to optimize bus allocation, adjusting the demand ratios and recalculating the number of buses assigned to each route and the express bus until the number of buses required is minimized. The ratio acts as a flexible guide to optimize the distribution of passengers across the regular and express routes.
 
 ### Assumptions made in the model:
 * Demand Allocation is Proportional: The model assumes that demand for the express bus is proportional to the total demand at the bus stops the express bus serves. This means that if one area experiences a surge in demand, a higher proportion of passengers will opt for the express bus, relieving congestion on the regular buses.
 * High-Demand Stops Will Benefit from Express Bus Service: The express bus is assumed to serve high-demand hotspots. It is expected that the express bus will attract passengers from these areas, particularly during peak demand times, reducing the burden on regular buses.
-Iterative Adjustment Leads to Optimal Allocation: The model assumes that adjusting the ratio of express bus demand iteratively will converge toward an optimal solution where the total number of buses used is minimized. This iterative process involves refining the ratio of demand for the express bus and recalculating the number of buses required until the minimum fleet size is reached while still fulfilling passenger demand.
+Iterative Adjustment Leads to Optimal Allocation: The model assumes that adjusting the ratio of express bus demand iteratively will converge toward an optimal solution where the total number of buses used is minimized. This iterative process involves refining the ratio of demand for the express bus and recalculating the number of buses required until the minimum fleet size is reached while still fulfilling passenger demand. This ratio can act as a starting point for operators to adjust the express bus allocation based on observed passenger response and feedback over time.
 * Passenger Behavior is Predictable and Stable: It is assumed that passengers will always behave favorably in response to the express bus service, with a sizable number of passengers willing to shift to the express bus.
 
 
