@@ -84,13 +84,11 @@ Windows :
 
 ![image](https://github.com/user-attachments/assets/26935eaa-f986-422f-8ae1-2d23599fea82)
 
-6. Run the Application 
-
-![image](https://github.com/user-attachments/assets/aa261127-1781-4849-894b-01f70de47bbc)
+6. Run the Docker Below
 
 
 # Docker Deployment 
-1. Build the Docker Image 
+1. Build the Docker Image ( Make sure your Docker application is operating)
 
 ```
 docker build -t transport-analysis .
