@@ -14,7 +14,7 @@ These correlations highlight that location and time are the primary factors infl
 
 In addition to consumer-based features, we examined the correlation matrix for time-based factors to better understand their impact on demand:
 
-`minute`: The strongest correlation was found with the minute at which the journey begins, with a correlation of 0.51. This suggests that specific intervals within each hour significantly affect demand, possibly due to scheduled start times for classes that lead to consistent surges at specific minutes.
+`minute`: The strongest correlation was found with the minute at which the journey begins, with a correlation of 0.53. This suggests that specific intervals within each hour significantly affect demand, possibly due to scheduled start times for classes that lead to consistent surges at specific minutes.
 
 `is_weekends`: The feature indicating whether the trip occurs on a weekday or weekend (is_weekends) showed a correlation of 0.43. This indicates a substantial difference in demand patterns between weekdays and weekends, likely due to varying campus activity levels, with weekends typically seeing reduced usage.
 
