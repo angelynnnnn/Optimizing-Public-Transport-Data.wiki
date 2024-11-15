@@ -10,58 +10,63 @@ Synthetic Data Generation: To supplement survey responses, synthetic data was ge
 This is an example of our Survey Questions
 [DSA3101 Survey Questions.pdf](https://github.com/user-attachments/files/17712830/DSA3101.Survey.Questions.pdf)
 
-The dataset contains variables capturing essential information about user demographics, travel patterns, satisfaction, and feedback.
+The dataset clean.csv contains these Column Name , Data types and their description .
 
-### User Demographics
-
-Role: User role at NUS (e.g., student, faculty, visitor).
-
-Shuttle Usage Frequency: How often the shuttle is used.
-
-Primary Purpose: Main purpose for shuttle use, like commuting to classes.
-
-### Travel Patterns
-
-Days of Use: Typical days of shuttle use.
-
-Time Blocks: Times of day for shuttle use.
-
-Routes: Routes frequently used.
-
-Boarding and Alighting Points: Common stops.
-
-Travel Duration: Average self-reported commute time.
-
-### Satisfaction Metrics
-
-Frequency: Rating for bus frequency satisfaction.
-
-Punctuality: Satisfaction with bus punctuality.
-
-Cleanliness: Cleanliness satisfaction.
-
-Safety: Safety satisfaction.
-
-Route Coverage: Satisfaction with route coverage.
-
-Crowdedness: Crowdedness perception (1-5).
-
-### Pain Points and Preferences
-
-Top Frustrations: Ranked challenges like overcrowding.
-
-Boarding Difficulty: Frequency of being unable to board.
-
-Desired Improvements: Ranked preferences for service improvements.
-
-Special Event Accommodation: Service adequacy during events.
-
-Seasonal Variations: Noted changes in service quality.
-
-### Open-Ended Feedback
-
-Suggested Changes: User suggestions on service improvements, analyzed for sentiment.
-
+| Column Name                     | Data Type | Description                                                     |
+|---------------------------------|-----------|-----------------------------------------------------------------|
+| `role`                          | object    | The role of the respondent (e.g., Undergraduate student, Staff).|
+| `frequency_of_travel`           | object    | How often the respondent uses the shuttle service.              |
+| `primary_purpose`               | object    | The primary purpose of using the shuttle.                       |
+| `travel_days`                   | object    | Days of the week the respondent travels on the shuttle.         |
+| `travel_hours`                  | object    | The hours of the day during which the respondent travels.       |
+| `ISB_Service_trip_1`            | object    | Name of the shuttle service used for the first recorded trip.   |
+| `bus_stop_board_trip_1`         | object    | Boarding bus stop for the first trip.                           |
+| `bus_stop_alight_trip_1`        | object    | Alighting bus stop for the first trip.                          |
+| `day_of_the_week_trip_1`        | object    | Day of the week for the first trip.                             |
+| `time_start_trip_1`             | time      | Start time of the first trip.                                   |
+| `travel_duration_trip_1`        | object    | Estimated travel duration for the first trip.                   |
+| `frequency_trip_1`               | object    | User satisfaction rating with the frequency of service on the first recorded trip.                             |
+| `punctuality_trip_1`             | object    | User satisfaction rating with the punctuality of service on the first recorded trip.                           |
+| `cleanliness_trip_1`             | object    | User satisfaction rating with the cleanliness on the first recorded trip.                                      |
+| `safety_trip_1`                  | object    | User satisfaction rating with safety on the first recorded trip.                                               |
+| `coverage_trip_1`                | object    | User satisfaction rating with route coverage on the first recorded trip.                                       |
+| `crowdedness_trip_1`             | object    | User satisfaction rating with crowdedness on the first recorded trip.                                          |
+| `ISB_Service_trip_2`             | object    | Code of the shuttle service used for the second recorded trip.                                                 |
+| `bus_stop_board_trip_2`          | object    | Boarding bus stop for the second recorded trip.                                                                |
+| `bus_stop_alight_trip_2`         | object    | Alighting bus stop for the second recorded trip.                                                               |
+| `day_of_the_week_trip_2`         | object    | Day of the week for the second recorded trip.                                                                  |
+| `time_start_trip_2`              | time      | Start time of the second recorded trip.                                                                        |
+| `travel_duration_trip_2`         | object    | Estimated duration of the second recorded trip.                                                                |
+| `frequency_trip_2`               | object    | User satisfaction rating with the frequency of service on the second recorded trip.                            |
+| `punctuality_trip_2`             | object    | User satisfaction rating with the punctuality of service on the second recorded trip.                          |
+| `cleanliness_trip_2`             | object    | User satisfaction rating with the cleanliness on the second recorded trip.                                     |
+| `safety_trip_2`                  | object    | User satisfaction rating with safety on the second recorded trip.                                              |
+| `coverage_trip_2`                | object    | User satisfaction rating with route coverage on the second recorded trip.                                      |
+| `crowdedness_trip_2`             | object    | User satisfaction rating with crowdedness on the second recorded trip.                                         |
+| `usage_influence_convenience`    | object    | Influence of convenience on usage of the shuttle service.                                                      |
+| `usage_influence_cost`           | object    | Influence of cost on usage of the shuttle service.                                                             |
+| `usage_influence_lack_of_options`| object    | Influence of lack of transport options on shuttle service usage.                                               |
+| `usage_influence_availability_of_parking` | object | Influence of parking availability on shuttle service usage.                                                    |
+| `usage_influence_environmental`  | object    | Influence of environmental concerns on shuttle service usage.                                                  |
+| `prioritize_frequency`           | object    | Rank of importance given to shuttle service frequency.                                                         |
+| `prioritize_punctuality`         | object    | Rank of importance given to shuttle service punctuality.                                                       |
+| `prioritize_cleanliness`         | object    | Rank of importance given to shuttle cleanliness.                                                               |
+| `prioritize_safety`              | object    | Rank of importance given to shuttle safety.                                                                    |
+| `prioritize_bus_route_coverage`  | object    | Rank of importance given to bus route coverage.                                                                |
+| `prioritize_crowdedness`         | object    | Rank of importance given to crowdedness on the shuttle.                                                        |
+| `top_3_frustrations`             | object    | The respondent's top three frustrations with the shuttle service.                                              |
+| `not_able_to_get_on`             | object    | Frequency of not being able to board due to crowdedness.                                                       |
+| `additional_features_frequency`  | object    | Preferred improvements in frequency of shuttle service.                                                        |
+| `additional_features_seats`      | object    | Preferred improvements in seating availability.                                                                |
+| `additional_features_cleanliness`| object    | Preferred improvements in cleanliness.                                                                         |
+| `additional_features_comfortable`| object    | Preferred improvements in comfort.                                                                             |
+| `additional_features_route_coverage` | object | Preferred improvements in route coverage.                                                                      |
+| `additional_features_updates`    | object    | Preferred improvements in service updates.                                                                     |
+| `issues_with_quality_of_info`    | object    | Issues identified with the quality of information provided.                                                    |
+| `special_events`                 | object    | Whether there are special events impacting shuttle use.                                                        |
+| `seasonal_changes`               | object    | Whether seasonal changes impact shuttle service usage.                                                         |
+| `seasonal_changes_specific`      | object    | Specific details about how seasonal changes impact shuttle service usage.                                      |
+| `further_comments`               | object    | Any additional feedback provided by the respondent.       
 # Initial Data Exploration Findings 
 
 Exploratory data analysis provided several insights into shuttle usage patterns, user satisfaction, and common challenges, which are summarized as follows:
