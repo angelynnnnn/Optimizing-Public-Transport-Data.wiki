@@ -107,6 +107,10 @@ docker run --env-file .env -p 8501:8501 transport-analysis
 
 * Ensure your .env file contains your Mapbox API key, instructions can be found [here](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/blob/main/README.md#running-streamlit).
 
+3. Open the Streamlit application
+
+Enter `localhost:8501/` into your browser and it should be working.
+
 # Dependency Management
 
 All dependencies are listed in the requirements.txt file. Installing them using pip install -r requirements.txt ensures that the correct versions are used, promoting reproducibility.
