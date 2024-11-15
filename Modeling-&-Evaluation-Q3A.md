@@ -12,6 +12,8 @@ These factors will allow us to determine if the current resource allocation i.e 
 
 # Explanation of Visualisation Choices
 
+For the purpose of analysis, rather than using models, different visualisation technique should instead be considered. Using the appropriate visualisation techniques enables us to understand our data more easily, clearly, and derive more meaningful conclusions from the data, as well as allow other readers to interpret and understand our project with clarity.
+
 ## General Travel Patterns
 
 First, we need to look at general travel patterns to decide which areas will yield more valuable insights upon analysis. One of the most relevant statistics for illustrating general travel patterns exhibited by users of the ISB Service is the count, or number of trips. The data can easily be stored in data frames and read directly from there for further analysis. For the purpose of better readability and showing and emphasising contrast between variables, visualisations such as bar charts and line graphs were used.
