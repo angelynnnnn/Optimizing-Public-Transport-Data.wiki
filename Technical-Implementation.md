@@ -92,15 +92,20 @@ Windows :
 # Docker Deployment 
 1. Build the Docker Image 
 
-![image](https://github.com/user-attachments/assets/b2429e5a-7bab-4af9-b949-7fd9a040c373)
+```
+docker build -t transport-analysis .
+```
 
 
 *transport-analysis can be replaced by the file name you want it to be 
 
 2. Run the Docker Container 
 
-![image](https://github.com/user-attachments/assets/9c9cd976-3f32-46a5-905f-83d2587704fa)
+```
+docker run --env-file .env -p 8501:8501 transport-analysis
+```
 
+* Ensure your .env file contains your Mapbox API key, instructions can be found [here](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/blob/main/README.md#running-streamlit).
 
 # Dependency Management
 
