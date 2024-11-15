@@ -54,14 +54,6 @@ Overall, these visualisations serve as a tangible, more easily digestible repres
 
 ![image](https://github.com/user-attachments/assets/2cc1aa40-f6a9-402d-98f6-062935ad5c54)
 
-![image](https://github.com/user-attachments/assets/8847fd0b-5bec-48a3-a1b7-30d08c5f165e)
-
-![image](https://github.com/user-attachments/assets/f1d84f53-b48a-4263-971c-ec63f2bb00f2)
-
-![image](https://github.com/user-attachments/assets/5ea584ee-1615-499b-9763-37f62e5921b8)
-
-![image](https://github.com/user-attachments/assets/79bb8c2e-a582-4e67-a3c2-b59777aa10ee)
-
 ![image](https://github.com/user-attachments/assets/7f9787ad-7b66-4e1d-9d08-0eaea06ea6a5)
 
 # Evaluation of Visualisation Methods
