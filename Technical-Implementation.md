@@ -97,7 +97,7 @@ docker build -t transport-analysis .
 ```
 
 
-*transport-analysis can be replaced by the file name you want it to be 
+* `transport-analysis` can be replaced by the image name you want it to be 
 
 2. Run the Docker Container 
 
