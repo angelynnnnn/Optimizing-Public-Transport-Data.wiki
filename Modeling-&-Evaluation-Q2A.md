@@ -4,15 +4,15 @@ To perform the task of segmenting users and finding their unique needs and pain 
 
 ## Modeling Techniques Considered
 
-Principal component analysis (PCA): A linear dimension reduction technique. The data is transformed onto a new coordinate system, where the directions (principal components) that capture the greatest variation in the data are clearly identifiable.
+1. Principal component analysis (PCA): A linear dimension reduction technique. The data is transformed onto a new coordinate system, where the directions (principal components) that capture the greatest variation in the data are clearly identifiable.
 
-t-distributed stochastic neighbor embedding (t-SNE): A statistical technique for visualizing high-dimensional data by assigning each data point a position on a two-dimensional or three-dimensional map.
+2. t-distributed stochastic neighbor embedding (t-SNE): A statistical technique for visualizing high-dimensional data by assigning each data point a position on a two-dimensional or three-dimensional map.
 
-K-Means clustering: A technique derived from signal processing called vector quantization, which seeks to divide n observations into k clusters, where each observation is assigned to the cluster with the closest mean (centroid or cluster center), acting as the representative or prototype of that cluster.
+3. K-Means clustering: A technique derived from signal processing called vector quantization, which seeks to divide n observations into k clusters, where each observation is assigned to the cluster with the closest mean (centroid or cluster center), acting as the representative or prototype of that cluster.
 
-Boxplot: a method for demonstrating visually the locality and groups of numerical data through their quartiles.
+4. Boxplot: a method for demonstrating visually the locality and groups of numerical data through their quartiles.
  
-Bar graphs: A bar graph presents categorical data with rectangular bars with heights or lengths proportional to the values that they represent.    
+5. Bar graphs: A bar graph presents categorical data with rectangular bars with heights or lengths proportional to the values that they represent.    
 
 ## Model Selection criteria
 We wanted to select models where the results could be interpreted and visualised easily. Since our data had a lot of features, making our data very high-dimensional, especially after doing one-hot encoding for nominal categories, we wanted to easily visualise clusters in a 2-dimensional or 3-dimensional space.
