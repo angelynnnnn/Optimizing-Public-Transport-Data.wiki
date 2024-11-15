@@ -46,12 +46,18 @@ Key aspects of the model output:
 1. Number of Buses per Route: Number of buses required for each specific route based on factors like time of day, route characteristics, and expected demand.
 2. Total Number of Buses: Total number of buses needed across all routes during the specified time period, which is the sum of the buses allocated to each route. This allows for better planning of fleet utilization, helping to reduce idle buses and avoid fleet shortages.
 
+# Evaluation
+## Evaluation of Model against Business Objectives
+Although the model successfully directs buses to high-demand stops, thereby improving efficiency, it does not account for nuanced variations in demand across all stops. This could limit its flexibility to adapt when demand shifts unexpectedly. While the iterative approach aims to optimize allocations, it might fall short if actual demand patterns diverge from the model’s assumptions. By focusing on minimal fleet usage, the model aligns with cost-minimising goals, though its reliance on heuristic and iterative methods may reduce forecasting accuracy. If demand estimates differ significantly from real-world patterns, this could lead to increased costs through last-minute resource adjustments, added maintenance, or operational inefficiencies. In summary, while the model provides a theoretical framework for reducing fleet size and improving efficiency, its simplified assumptions and limited adaptability may impact performance under variable or high-demand conditions, potentially affecting both passenger satisfaction and operational costs. This model should hence be considered as a tool to inform decision-making, rather than one that makes decisions.
+
 ## Limitations of the Current Approach
 Assumption of Demand Fulfillment: The model assumes that by meeting the demand at the highest-demand stop, demand at other stops will automatically be fulfilled. While this is a reasonable assumption in most cases, it may not always hold true, especially in more complex routes with varied passenger flows. One possible method of addressing this would be to using origin-destination (OD) flow models to track how passengers move along the route, better predicting the demand at each stop without over-relying on the highest-demand stop.
 
 Lack of Real-Time Demand Data for Express Bus: Since demand for the express bus is estimated using a ratio, it may not always accurately reflect the actual demand. This limitation can be addressed by calculating demand as the number of people whose trips are within the stops in the express bus route, which we did not do due to the extensive computational resources and a large amount of processing time required. 
 
 Shorter Time Interval: The model currently operates on shorter time intervals of 15 minutes, aiming to account for the dynamic nature of demand fluctuations. While this approach can capture rapid changes, it may not provide the most meaningful insights for bus operators. Shorter intervals can make it challenging to address broader demand patterns or sustained peaks, which are often more relevant for practical scheduling and resource allocation. This can be addressed by considering demand over a longer period of time, focusing on the top 5 peak demand windows per day or multiple days, helping operators plan for the highest-impact periods without being overwhelmed by minor fluctuations.
+
+Lack of Real-Time Road Conditions and Speed Data: The model does not account for real-time road conditions or bus speeds, impacting accuracy. This means it can only serve as a general guide rather than an accurate real-time demand predictor. Factoring in real-time data could improve its responsiveness and relevance for operators.
 
 ## Suggestions for Model Improvements
 
