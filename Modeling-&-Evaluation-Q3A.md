@@ -48,7 +48,7 @@ Overall, these visualisations serve as a tangible, more easily digestible repres
 
 ![image](https://github.com/user-attachments/assets/24795ded-d2d3-471e-be6d-23fb340ff8ff)
 
-##
+## Sample Visualisation after User Segmentation (by Purpose of Travel)
 
 ![image](https://github.com/user-attachments/assets/a0ad9b49-c87a-4bc7-9d75-b3b751e81be6)
 
