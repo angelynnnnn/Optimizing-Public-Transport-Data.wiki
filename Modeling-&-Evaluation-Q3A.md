@@ -64,12 +64,14 @@ Overall, these visualisations serve as a tangible, more easily digestible repres
 
 ![image](https://github.com/user-attachments/assets/7f9787ad-7b66-4e1d-9d08-0eaea06ea6a5)
 
-# Suggestions for Improvements in Analysis
+# Evaluation of Visualisation Methods
 
-There are 2 main areas of improvement. Firstly, while having the graphs over time display over relatively large time intervals can be useful in identifying general hours or periods of high activity, it might be more helpful to also accompany that with graphs over time that are continuous i.e not using time intervals or having infinitesimally small intervals, in order to capture specific bus timings and schedules more accurately. 
+The goal was to build visualisations that improved our efficiency of reading and drawing conclusions for our data with respect to common travel patterns exhibited by ISB service users. As a whole, the visualisations used were simple and sufficient to derive basic yet meaningful results from. However, it must be acknowledged that the simplicity and lack of variety in visualisation methods means that we were unable to draw more complex relationships between all available variables from our data set, whether or not they are relevant to the business understanding or not.
+
+Specifically, there are 2 main areas of improvement. Firstly, while having the graphs over time display over relatively large time intervals can be useful in identifying general hours or periods of high activity, it might be more helpful to also accompany that with graphs over time that are continuous i.e not using time intervals or having infinitesimally small intervals, in order to capture specific bus timings and schedules more accurately. 
 
 Secondly, rather that simply using plain heatmaps to show geospatial relationships, packages such as folium could have been considered. The usage of maps identical to the bus routes for the ISB Service will certainly help us contextualise and visualise the problem more clearly. For instance, relationships and conclusions with regards to facilities visible on the map can be drawn more easily. Furthermore, bus routes and bus crowdedness can be mapped out more easily, and problematic locations/zones with respect to specific bus services can be pinpointed as well.
 
-# Additional Comments
+## Additional Comments
 
 It can be observed across the various sections of analysis that the data is not entirely consistent with ISB Service operations. For one, looking at the number of trips across the day, there is an obvious absence of data for the 2100H - 2300H, even though the buses operate from 0700H - 2300H. Moreover, the presence of many void entries should be noted. For instance, just from the bar graph displaying the count of trips at bus stops with respect to the A1 bus service, it can be clearly seen that 0 trips start from the location "Opp UHC", and also 0 trips end at the locations "PGP Terminal", "University Hall" and "YIH". Obviously, it does not make sense that there are locations where literally nobody boards/alights from. Therefore, we must acknowledge the limitations of our data, which very likely lacks entries for certain bus services/stops. The absence of essential data points further influences the generation of synthetic data, which emulates the spread of variables for the pre-existing data points. This is also addressed in the [Lessons Learned](https://github.com/angelynnnnn/Optimizing-Public-Transport-Data/wiki/Lessons-Learned) page later.
