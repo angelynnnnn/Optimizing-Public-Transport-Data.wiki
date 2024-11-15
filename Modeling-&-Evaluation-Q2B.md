@@ -28,7 +28,7 @@ If there are more people waiting at the bus stop, a larger weight will be given.
 
 ### Limitations of current approach
 
-**Limited factors considered**: The priority score is currently calculated only based on waiting time and crowdedness of the bus stops, and other factors such as connectivity are not being considered. While efficiency can be improved by addressing waiting time and crowdedness, these other factors can help to determine whether a new bus route should serve the bus stop.
+**Limited factors considered**: The priority score is currently calculated only based on waiting time and crowdedness of the bus stops, and other factors such as connectivity are not being considered. Including these factors can give us a more accurate indication of whether a bus stop should be included in the route.
 
 **Dependence on predicted demand data**
 The calculations of scores are highly dependent on the demand provided by the prediction model. If the model is inaccurate, it could lead to inaccuracies in the priority scores. For example, if the demand for bus K at Kent Vale is wrongly predicted to be higher than actual, the number of man-minutes spent waiting will be skewed, which the algorithm will wrongly determine that Kent Vale has a high priority score, when in fact the actual demand for it is low. 
