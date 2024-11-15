@@ -3,10 +3,19 @@ In order to figure out the top few features affecting satisfaction levels, we fi
 # Modeling
 
 ## Modeling techniques considered
-To predict user satisfaction, we explored several different modeling methods. First, we considered a Decision Tree Classifier because it’s easy to understand and can clearly show which factors, like punctuality or bus coverage, have the most impact on satisfaction. We also thought about using Random Forests, which build multiple decision trees to improve accuracy by capturing more patterns in the data. Additionally, we looked at Logistic Regression as a simpler model to use as a comparison, and Support Vector Machines (SVM), which are good at handling more complex patterns if we needed more flexibility. Each model had its strengths, so we carefully compared them.
+To predict user satisfaction, we explored several different modeling methods. 
+1. Decision Tree Classifier: It’s easy to understand and can clearly show which factors, like punctuality or bus coverage, have the most impact on satisfaction. 
+2. Random Forests: Build multiple decision trees to improve accuracy by capturing more patterns in the data. 
+3. Logistic Regression: A simpler model to use as a comparison
+4. Support Vector Machines (SVM): Good at handling more complex patterns if we needed more flexibility. 
+
+Each model had its strengths, so we carefully compared them.
 
 ## Model Selection Criteria
-We chose our final model based on a few key needs. First, we wanted the model to be easy to interpret so we could clearly understand which factors were most important for satisfaction, making the results actionable for improvements. We also focused on models that performed well in terms of accuracy and precision, meaning they made reliable predictions. Since our data was imbalanced (with more satisfied users than dissatisfied), we preferred models that could handle this imbalance and still identify dissatisfied users. Lastly, we wanted a model that was computationally efficient—in other words, it should not take too long to run, making it easier to work with.
+We chose our final model based on a few key needs. 
+1. Easy to interpret: This is so we could clearly understand which factors were most important for satisfaction, making the results actionable for improvements. 
+2. Performance: The model should perform well in terms of accuracy and precision, meaning they made reliable predictions. Since our data was imbalanced (with more satisfied users than dissatisfied), we preferred models that could handle this imbalance and still identify dissatisfied users. 
+3. Computationally efficient: It should not take too long to run, making it easier to work with.
 
 ## Detailed Description of the Chosen Model
 After considering all the options, we decided to use a Decision Tree Classifier as our main model. Decision trees are easy to interpret, which aligns well with our goal of identifying what factors most affect satisfaction. To address the imbalance in our data, we used a setting called class_weight='balanced', which helps the model pay more attention to the less common dissatisfied cases. To avoid making the model too complex, we limited its depth to 5 levels, which helps it generalize well to new data and avoids overfitting, where the model would be too tailored to our current data.
